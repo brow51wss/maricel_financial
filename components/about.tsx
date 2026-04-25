@@ -13,14 +13,14 @@ export default function About() {
   return (
     <section
       id="about"
-      className="section-surface py-24 lg:py-32 overflow-hidden"
+      className="section-surface py-24 lg:py-32 overflow-hidden relative"
       aria-labelledby="about-heading"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
         <div className="relative order-2 lg:order-1">
           <div className="relative">
             <img
-              src="https://placehold.co/560x660/1e293b/60a5fa?text=[Your+Image+Goes+Here]"
+              src="https://images.unsplash.com/photo-1648577736128-2dea491616ea?w=1120&h=1320&q=80&auto=format&fit=crop"
               alt="Marlon Sarmiento, financial advisor at Maricel Financial Solutions"
               width={560}
               height={660}
@@ -78,6 +78,20 @@ export default function About() {
             ))}
           </ul>
         </div>
+      </div>
+
+      {/* Chevron divider → WhyUs (dark) */}
+      <div className="absolute bottom-0 left-0 right-0 pointer-events-none" aria-hidden="true">
+        <svg
+          viewBox="0 0 1440 80"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="none"
+          className="w-full block"
+          style={{ height: '80px' }}
+        >
+          <path d="M0,0 L720,80 L1440,0 L1440,80 L0,80 Z" fill="#0f172a" />
+        </svg>
       </div>
     </section>
   )

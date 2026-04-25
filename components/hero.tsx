@@ -17,52 +17,65 @@ export default function Hero() {
   return (
     <section
       className="relative min-h-screen flex items-center overflow-hidden"
-      style={{ background: 'linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #1e3a5f 100%)' }}
       aria-label="Hero"
     >
+             {/* Full-cover video background — cross-device compatible */}
+             <video
+               autoPlay
+               muted
+               loop
+               playsInline
+               poster="/videos/fallback.webp"
+               className="absolute inset-0 w-full h-full object-cover object-center"
+               aria-hidden="true"
+             >
+               <source src="/videos/hero-web.webm" type="video/webm" />
+               <source src="/videos/hero-web.mp4" type="video/mp4" />
+             </video>
+
+      {/* Dark gradient overlay — stronger left for readability, reveals photo on right */}
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            'linear-gradient(105deg, rgba(15,23,42,0.50) 0%, rgba(15,23,42,0.70) 45%, rgba(15,23,42,0.20) 75%, rgba(15,23,42,0.35) 100%)',
+        }}
+        aria-hidden="true"
+      />
+
+      {/* Dot-grid texture */}
+      <div
+        className="absolute inset-0 pointer-events-none"
+        aria-hidden="true"
+        style={{
+          backgroundImage: 'radial-gradient(rgba(96,165,250,0.10) 1px, transparent 1px)',
+          backgroundSize: '28px 28px',
+        }}
+      />
+
+      {/* Blue glow */}
       <div
         className="absolute inset-0 pointer-events-none"
         aria-hidden="true"
         style={{
           background:
-            'radial-gradient(ellipse 70% 60% at 80% 40%, rgba(59,130,246,0.12) 0%, transparent 70%)',
-        }}
-      />
-      <div
-        className="absolute top-1/4 -left-16 w-64 h-64 rounded-full pointer-events-none"
-        aria-hidden="true"
-        style={{
-          background: 'radial-gradient(circle, rgba(96,165,250,0.07) 0%, transparent 70%)',
+            'radial-gradient(ellipse 50% 60% at 85% 30%, rgba(59,130,246,0.15) 0%, transparent 70%)',
         }}
       />
 
-      <div className="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
-        {[...Array(3)].map((_, i) => (
-          <div
-            key={i}
-            className="absolute rounded-full border"
-            style={{
-              width: `${300 + i * 180}px`,
-              height: `${300 + i * 180}px`,
-              right: `-${60 + i * 40}px`,
-              top: `50%`,
-              transform: 'translateY(-50%)',
-              borderColor: `rgba(59,130,246,${0.06 - i * 0.015})`,
-            }}
-          />
-        ))}
-      </div>
+      {/* Main content — left-aligned, well above the wave */}
+      <div className="relative max-w-7xl mx-auto px-6 lg:px-10 pt-32 pb-44 lg:pb-52 w-full">
+        <div className="max-w-2xl flex flex-col gap-8">
 
-      <div className="relative max-w-7xl mx-auto px-6 lg:px-10 pt-28 pb-20 lg:pt-36 lg:pb-28 grid lg:grid-cols-2 gap-16 items-center w-full">
-        <div className="flex flex-col gap-8">
-          <div className="inline-flex items-center gap-2 w-fit px-4 py-2 rounded-full border border-[#60a5fa]/30 bg-[#3b82f6]/10">
-            <span className="w-2 h-2 rounded-full bg-[#60a5fa] animate-pulse" />
-            <span className="font-link text-xs font-medium text-[#60a5fa] tracking-widest uppercase">
-              Financial Planning Specialist
+          {/* Babun-style badge */}
+          <div className="inline-flex items-center gap-3 w-fit">
+            <span className="font-link text-[10px] font-bold text-[#60a5fa] tracking-[0.2em] uppercase">
+              <span className="text-[#f97316]">#</span> Financial Planning Specialist
             </span>
+            <span className="h-px w-10 bg-[#60a5fa]/40" aria-hidden="true" />
           </div>
 
-          <h1 className="font-headline text-4xl sm:text-5xl lg:text-6xl text-white leading-tight text-pretty">
+          <h1 className="font-headline text-5xl sm:text-6xl lg:text-7xl text-white leading-tight text-pretty">
             Build the Future{' '}
             <span className="text-gradient">Your Family</span>{' '}
             Deserves
@@ -75,19 +88,20 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row gap-4">
             <button
               onClick={() => handleScroll('#contact')}
-              className="group font-link text-sm font-semibold bg-[#3b82f6] hover:bg-[#60a5fa] text-white px-8 py-4 rounded-xl transition-all duration-200 hover:shadow-xl hover:shadow-[#3b82f6]/30 flex items-center justify-center gap-2 tracking-wide"
+              className="group font-link text-sm font-semibold bg-[#3b82f6] hover:bg-[#2563eb] text-white px-8 py-4 rounded-xl transition-all duration-200 hover:shadow-xl hover:shadow-[#3b82f6]/30 flex items-center justify-center gap-2 tracking-wide"
             >
               Book a Free Consultation
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
             </button>
             <button
               onClick={() => handleScroll('#services')}
-              className="font-link text-sm font-semibold border border-white/20 hover:border-[#60a5fa]/60 text-white px-8 py-4 rounded-xl transition-all duration-200 hover:bg-white/5 tracking-wide"
+              className="font-link text-sm font-semibold border border-white/20 hover:border-[#60a5fa]/50 text-white px-8 py-4 rounded-xl transition-all duration-200 hover:bg-white/5 tracking-wide"
             >
               Explore Services
             </button>
           </div>
 
+          {/* Trust badges — comfortably above the wave */}
           <div className="flex flex-col sm:flex-row gap-6 pt-2">
             {trustBadges.map(({ icon: Icon, label }) => (
               <div key={label} className="flex items-center gap-2.5">
@@ -99,43 +113,41 @@ export default function Hero() {
             ))}
           </div>
         </div>
+      </div>
 
-        <div className="hidden lg:flex justify-end items-center relative">
-          <div className="relative w-full max-w-md">
-            <img
-              src="https://placehold.co/520x620/1e293b/60a5fa?text=[Your+Image+Goes+Here]"
-              alt="Financial advisor helping a family plan their future"
-              width={520}
-              height={620}
-              className="rounded-2xl object-cover w-full shadow-2xl shadow-black/40 relative z-10"
-              style={{ border: '1px solid rgba(96,165,250,0.2)' }}
-            />
-            <div
-              className="absolute -bottom-6 -left-6 z-20 glass-card rounded-2xl p-5 shadow-xl"
-              style={{ background: 'rgba(30,41,59,0.9)', border: '1px solid rgba(96,165,250,0.2)' }}
-            >
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-[#3b82f6] flex items-center justify-center">
-                  <TrendingUp className="w-5 h-5 text-white" aria-hidden="true" />
-                </div>
-                <div>
-                  <p className="font-link text-xs text-slate-400 tracking-wide">Portfolio Growth</p>
-                  <p className="font-headline text-xl text-white">+24.8%</p>
-                </div>
-              </div>
+      {/* Floating stat cards — bottom-right, above the wave */}
+      <div className="absolute bottom-28 right-6 lg:right-10 hidden lg:flex gap-4 z-20">
+        <div
+          className="rounded-2xl p-5 shadow-2xl"
+          style={{
+            background: 'rgba(15,23,42,0.90)',
+            border: '1px solid rgba(96,165,250,0.25)',
+            backdropFilter: 'blur(12px)',
+          }}
+        >
+          <div className="flex items-center gap-3">
+            <div className="w-10 h-10 rounded-full bg-[#3b82f6] flex items-center justify-center">
+              <TrendingUp className="w-5 h-5 text-white" aria-hidden="true" />
             </div>
-            <div
-              className="absolute -top-4 -right-4 z-20 rounded-xl p-4 shadow-xl"
-              style={{ background: 'rgba(30,41,59,0.92)', border: '1px solid rgba(96,165,250,0.2)' }}
-            >
-              <p className="font-link text-xs text-slate-400 tracking-wide mb-1">Clients Protected</p>
-              <p className="font-headline text-2xl text-white">500+</p>
+            <div>
+              <p className="font-link text-xs text-slate-400 tracking-wide">Portfolio Growth</p>
+              <p className="font-headline text-xl text-white">+24.8%</p>
             </div>
           </div>
         </div>
+        <div
+          className="rounded-xl p-4 shadow-2xl flex flex-col justify-center"
+          style={{
+            background: 'rgba(15,23,42,0.90)',
+            border: '1px solid rgba(96,165,250,0.25)',
+            backdropFilter: 'blur(12px)',
+          }}
+        >
+          <p className="font-link text-xs text-slate-400 tracking-wide mb-1">Clients Protected</p>
+          <p className="font-headline text-2xl text-white">500+</p>
+        </div>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 h-24 pointer-events-none" aria-hidden="true" style={{ background: 'linear-gradient(to top, #f8fafc, transparent)' }} />
     </section>
   )
 }

@@ -1,41 +1,29 @@
-import { Handshake, LineChart, BookOpen, Target, Clock, Lock } from 'lucide-react'
+import { CalendarDays, FileText, TrendingUp, ArrowRight } from 'lucide-react'
 
-const reasons = [
+const steps = [
   {
-    icon: Handshake,
-    title: 'Client-First Philosophy',
+    number: '01',
+    icon: CalendarDays,
+    tag: 'Discovery',
+    title: 'Schedule Your Free Consultation',
     description:
-      'We put your goals before any product recommendation. Our advice is built on what is right for you, not what earns us the most.',
+      'We start by listening. In your first meeting we understand your income, goals, family situation, and what financial security means to you — no obligations, no pressure.',
   },
   {
-    icon: Target,
-    title: 'Tailored Strategies',
+    number: '02',
+    icon: FileText,
+    tag: 'Strategy',
+    title: 'Receive Your Personalized Financial Plan',
     description:
-      'No cookie-cutter plans. Every financial roadmap we build is unique to your income, family structure, and long-term vision.',
+      'We analyze your needs and build a clear, actionable roadmap — covering insurance, investments, retirement, and education funds — tailored precisely to your life.',
   },
   {
-    icon: BookOpen,
-    title: 'Financial Education',
+    number: '03',
+    icon: TrendingUp,
+    tag: 'Growth',
+    title: 'Grow & Evolve With Confidence',
     description:
-      'We believe informed clients make better decisions. We educate you throughout the process so you stay in control of your future.',
-  },
-  {
-    icon: LineChart,
-    title: 'Results-Oriented Guidance',
-    description:
-      'We track your progress and adapt strategies as your life changes — proactive guidance, not reactive patching.',
-  },
-  {
-    icon: Clock,
-    title: 'Long-Term Partnership',
-    description:
-      'Our relationship does not end after signing. We are with you through life milestones, market changes, and family growth.',
-  },
-  {
-    icon: Lock,
-    title: 'Trusted & Transparent',
-    description:
-      'Full transparency on fees, timelines, and expectations. You will never be surprised by hidden costs or unclear terms.',
+      'Life changes — your plan should too. We monitor your portfolio, adjust strategies as milestones happen, and stay by your side as a long-term financial partner.',
   },
 ]
 
@@ -43,46 +31,88 @@ export default function WhyUs() {
   return (
     <section
       id="why-us"
-      className="py-24 lg:py-32"
-      style={{ background: 'linear-gradient(180deg, #f1f5f9 0%, #f8fafc 100%)' }}
+      className="py-24 lg:py-32 overflow-hidden"
+      style={{ background: 'linear-gradient(135deg, #0f172a 0%, #1e293b 100%)' }}
       aria-labelledby="why-us-heading"
     >
-      <div className="max-w-7xl mx-auto px-6 lg:px-10">
-        <div className="text-center mb-16 max-w-2xl mx-auto">
-          <p className="font-link text-xs font-semibold text-[#3b82f6] tracking-widest uppercase mb-3">
-            Why Choose Us
-          </p>
-          <h2
-            id="why-us-heading"
-            className="font-headline text-4xl lg:text-5xl text-[#1e293b] leading-tight text-balance"
+      {/* Dot-grid texture */}
+      <div
+        className="absolute inset-0 pointer-events-none"
+        aria-hidden="true"
+        style={{
+          backgroundImage: 'radial-gradient(rgba(96,165,250,0.06) 1px, transparent 1px)',
+          backgroundSize: '28px 28px',
+        }}
+      />
+
+      <div className="relative max-w-7xl mx-auto px-6 lg:px-10">
+        {/* Header row */}
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-20">
+          <div>
+            <p className="font-link text-xs font-semibold text-[#60a5fa] tracking-widest uppercase mb-3">
+              How Maricel Works
+            </p>
+            <h2
+              id="why-us-heading"
+              className="font-headline text-4xl lg:text-5xl text-white leading-tight text-pretty"
+            >
+              Your Path to Financial Security
+            </h2>
+          </div>
+          <a
+            href="#contact"
+            className="group inline-flex items-center gap-3 font-link text-sm font-semibold text-white border border-white/20 hover:border-[#60a5fa]/50 hover:bg-white/5 px-6 py-3.5 rounded-xl transition-all duration-200 w-fit"
           >
-            The Maricel Difference
-          </h2>
-          <p className="font-body text-slate-500 text-base leading-relaxed mt-4">
-            We are not just advisors — we are partners in your financial journey. Here is what sets us apart.
-          </p>
+            Schedule an Appointment
+            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-200" aria-hidden="true" />
+          </a>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {reasons.map(({ icon: Icon, title, description }) => (
+        {/* Steps grid — pb-20 gives the wave room without eating content */}
+        <div className="grid lg:grid-cols-3 gap-px bg-white/[0.06] rounded-2xl overflow-hidden">
+          {steps.map(({ number, icon: Icon, tag, title, description }) => (
             <div
-              key={title}
-              className="group flex flex-col gap-4 bg-white rounded-2xl p-7 border border-slate-100 hover:border-[#3b82f6]/25 hover:shadow-lg hover:shadow-[#3b82f6]/6 transition-all duration-300"
+              key={number}
+              className="group relative flex flex-col gap-6 p-8 lg:p-10 bg-[#0f172a] hover:bg-[#182035] transition-colors duration-300"
             >
-              <div className="flex items-center gap-4">
-                <div className="w-11 h-11 rounded-xl bg-[#eff6ff] border border-[#dbeafe] flex items-center justify-center group-hover:bg-[#3b82f6] group-hover:border-transparent transition-colors duration-300">
-                  <Icon
-                    className="w-5 h-5 text-[#3b82f6] group-hover:text-white transition-colors duration-300"
-                    aria-hidden="true"
-                  />
-                </div>
-                <h3 className="font-headline text-lg text-[#1e293b] leading-snug">{title}</h3>
+              {/* Giant ghost number */}
+              <span
+                className="absolute bottom-4 right-6 font-headline text-[8rem] leading-none text-white/[0.04] group-hover:text-white/[0.07] transition-colors duration-300 select-none pointer-events-none"
+                aria-hidden="true"
+              >
+                {number}
+              </span>
+
+              {/* Step number + tag */}
+              <div className="flex items-center justify-between">
+                <span className="font-link text-sm font-bold text-[#f97316] tracking-widest">
+                  {number}
+                </span>
+                <span className="font-link text-[10px] font-semibold text-[#60a5fa]/60 tracking-widest uppercase border border-[#60a5fa]/20 px-2.5 py-1 rounded-full">
+                  {tag}
+                </span>
               </div>
-              <p className="font-body text-sm text-slate-500 leading-relaxed">{description}</p>
+
+              {/* Icon */}
+              <div className="w-12 h-12 rounded-xl bg-[#3b82f6]/10 border border-[#3b82f6]/20 flex items-center justify-center group-hover:bg-[#3b82f6] group-hover:border-transparent transition-all duration-300">
+                <Icon
+                  className="w-6 h-6 text-[#60a5fa] group-hover:text-white transition-colors duration-300"
+                  aria-hidden="true"
+                />
+              </div>
+
+              {/* Text */}
+              <div>
+                <h3 className="font-headline text-xl text-white mb-3 leading-snug">{title}</h3>
+                <p className="font-body text-sm text-slate-400 leading-relaxed">{description}</p>
+              </div>
             </div>
           ))}
         </div>
       </div>
+
+      {/* Flowing wave divider → Testimonials (white) */}
+      
     </section>
   )
 }

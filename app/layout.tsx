@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import { DM_Serif_Display, Source_Sans_3, Inter } from 'next/font/google'
-import Script from 'next/script'
 import './globals.css'
 
 const dmSerifDisplay = DM_Serif_Display({
@@ -121,14 +120,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           name="twitter:image"
           content="https://placehold.co/1200x630/1e293b/60a5fa?text=Maricel+Financial+Solutions"
         />
-        <Script
+        <script
           id="json-ld-schema"
           type="application/ld+json"
-          strategy="beforeInteractive"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="font-sans antialiased">{children}</body>
+      <body className="font-sans antialiased overflow-x-hidden">{children}</body>
     </html>
   )
 }
