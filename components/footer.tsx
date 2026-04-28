@@ -66,6 +66,34 @@ export default function Footer() {
                 Heritage Homes, Marilao, Philippines 3019
               </a>
             </div>
+
+            {/* Social links */}
+            <div className="flex items-center gap-3 mt-1">
+              <a
+                href="https://www.facebook.com/profile.php?id=100063877670048"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow Maricel on Facebook"
+                className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:bg-[#D62B31]/20"
+                style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.10)' }}
+              >
+                <svg className="w-4 h-4 text-slate-300" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987H7.898V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+                </svg>
+              </a>
+              <a
+                href="https://www.messenger.com/t/100063877670048"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Message Maricel on Messenger"
+                className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:bg-[#D62B31]/20"
+                style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.10)' }}
+              >
+                <svg className="w-4 h-4 text-slate-300" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.936 1.47 5.551 3.773 7.258V22l3.451-1.895C10.06 20.352 11.014 20.5 12 20.5c5.523 0 10-4.145 10-9.257C22 6.145 17.523 2 12 2zm1.024 12.458-2.547-2.718-4.97 2.718 5.469-5.81 2.607 2.718 4.91-2.718-5.469 5.81z"/>
+                </svg>
+              </a>
+            </div>
           </div>
 
           <div>
