@@ -151,9 +151,18 @@ export default function Footer() {
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8">
-          <p className="font-body text-xs text-slate-500 text-center sm:text-left">
-            &copy; {year} Maricel Financial Solutions. All rights reserved.
-          </p>
+          <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-5">
+            <p className="font-body text-xs text-slate-500 text-center sm:text-left">
+              &copy; {year} Maricel Financial Solutions. All rights reserved.
+            </p>
+            <div className="flex items-center gap-4">
+              <a href="/privacy-policy" className="font-link text-xs text-slate-500 hover:text-[#D62B31] transition-colors duration-200">Privacy Policy</a>
+              <span className="text-slate-700" aria-hidden="true">·</span>
+              <a href="/terms" className="font-link text-xs text-slate-500 hover:text-[#D62B31] transition-colors duration-200">Terms &amp; Conditions</a>
+              <span className="text-slate-700" aria-hidden="true">·</span>
+              <a href="/cookies" className="font-link text-xs text-slate-500 hover:text-[#D62B31] transition-colors duration-200">Cookie Policy</a>
+            </div>
+          </div>
           <p className="font-body text-xs text-slate-600">
             Designed &amp; developed by{' '}
             <a
@@ -167,6 +176,7 @@ export default function Footer() {
           </p>
         </div>
       </div>
+    
     </footer>
   )
 }

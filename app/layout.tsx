@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Montserrat, Open_Sans } from 'next/font/google'
 import Script from 'next/script'
+import CookieConsent from '@/components/cookie-consent'
 import './globals.css'
 
 const montserrat = Montserrat({
@@ -141,7 +142,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           `}
         </Script>
       </head>
-      <body className="font-sans antialiased overflow-x-hidden">{children}</body>
+      <body className="font-sans antialiased overflow-x-hidden">
+        {children}
+        <CookieConsent />
+      </body>
     </html>
   )
 }
