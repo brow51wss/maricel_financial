@@ -32,7 +32,7 @@ export default function WhyUs() {
     <section
       id="why-us"
       className="py-24 lg:py-32 overflow-hidden"
-      style={{ background: 'linear-gradient(135deg, #0f172a 0%, #1e293b 100%)' }}
+      style={{ background: 'linear-gradient(135deg, #111111 0%, #2D2D2D 100%)' }}
       aria-labelledby="why-us-heading"
     >
       {/* Dot-grid texture */}
@@ -40,7 +40,7 @@ export default function WhyUs() {
         className="absolute inset-0 pointer-events-none"
         aria-hidden="true"
         style={{
-          backgroundImage: 'radial-gradient(rgba(96,165,250,0.06) 1px, transparent 1px)',
+          backgroundImage: 'radial-gradient(rgba(185,31,45,0.06) 1px, transparent 1px)',
           backgroundSize: '28px 28px',
         }}
       />
@@ -49,35 +49,35 @@ export default function WhyUs() {
         {/* Header row */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-20">
           <div>
-            <p className="font-link text-xs font-semibold text-[#60a5fa] tracking-widest uppercase mb-3">
+            <p className="font-link text-xs font-semibold text-[#D62B31] tracking-widest uppercase mb-3">
               How Maricel Works
             </p>
             <h2
               id="why-us-heading"
-              className="font-headline text-4xl lg:text-5xl text-white leading-tight text-pretty"
+              className="font-headline text-4xl lg:text-5xl text-white leading-tight text-pretty font-bold"
             >
               Your Path to Financial Security
             </h2>
           </div>
           <a
             href="#contact"
-            className="group inline-flex items-center gap-3 font-link text-sm font-semibold text-white border border-white/20 hover:border-[#60a5fa]/50 hover:bg-white/5 px-6 py-3.5 rounded-xl transition-all duration-200 w-fit"
+            className="group inline-flex items-center gap-3 font-link text-sm font-semibold text-white border border-white/20 hover:border-[#D62B31]/50 hover:bg-white/5 px-6 py-3.5 rounded-xl transition-all duration-200 w-fit"
           >
             Schedule an Appointment
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-200" aria-hidden="true" />
           </a>
         </div>
 
-        {/* Steps grid — pb-20 gives the wave room without eating content */}
+        {/* Steps grid */}
         <div className="grid lg:grid-cols-3 gap-px bg-white/[0.06] rounded-2xl overflow-hidden">
           {steps.map(({ number, icon: Icon, tag, title, description }) => (
             <div
               key={number}
-              className="group relative flex flex-col gap-6 p-8 lg:p-10 bg-[#0f172a] hover:bg-[#182035] transition-colors duration-300"
+              className="group relative flex flex-col gap-6 p-8 lg:p-10 bg-[#111111] hover:bg-[#1a1a1a] transition-colors duration-300"
             >
               {/* Giant ghost number */}
               <span
-                className="absolute bottom-4 right-6 font-headline text-[8rem] leading-none text-white/[0.04] group-hover:text-white/[0.07] transition-colors duration-300 select-none pointer-events-none"
+                className="absolute bottom-4 right-6 font-headline text-[8rem] leading-none text-white/[0.04] group-hover:text-white/[0.07] transition-colors duration-300 select-none pointer-events-none font-bold"
                 aria-hidden="true"
               >
                 {number}
@@ -85,34 +85,31 @@ export default function WhyUs() {
 
               {/* Step number + tag */}
               <div className="flex items-center justify-between">
-                <span className="font-link text-sm font-bold text-[#f97316] tracking-widest">
+                <span className="font-link text-sm font-bold text-[#D62B31] tracking-widest">
                   {number}
                 </span>
-                <span className="font-link text-[10px] font-semibold text-[#60a5fa]/60 tracking-widest uppercase border border-[#60a5fa]/20 px-2.5 py-1 rounded-full">
+                <span className="font-link text-[10px] font-semibold text-[#D62B31]/60 tracking-widest uppercase border border-[#D62B31]/20 px-2.5 py-1 rounded-full">
                   {tag}
                 </span>
               </div>
 
               {/* Icon */}
-              <div className="w-12 h-12 rounded-xl bg-[#3b82f6]/10 border border-[#3b82f6]/20 flex items-center justify-center group-hover:bg-[#3b82f6] group-hover:border-transparent transition-all duration-300">
+              <div className="w-12 h-12 rounded-xl bg-[#D62B31]/10 border border-[#D62B31]/20 flex items-center justify-center group-hover:bg-[#D62B31] group-hover:border-transparent transition-all duration-300">
                 <Icon
-                  className="w-6 h-6 text-[#60a5fa] group-hover:text-white transition-colors duration-300"
+                  className="w-6 h-6 text-[#D62B31] group-hover:text-white transition-colors duration-300"
                   aria-hidden="true"
                 />
               </div>
 
               {/* Text */}
               <div>
-                <h3 className="font-headline text-xl text-white mb-3 leading-snug">{title}</h3>
+                <h3 className="font-headline text-xl text-white mb-3 leading-snug font-bold">{title}</h3>
                 <p className="font-body text-sm text-slate-400 leading-relaxed">{description}</p>
               </div>
             </div>
           ))}
         </div>
       </div>
-
-      {/* Flowing wave divider → Testimonials (white) */}
-      
     </section>
   )
 }

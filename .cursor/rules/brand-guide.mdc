@@ -1,0 +1,148 @@
+---
+description: Brand guide for Maricel Financial Solutions. Apply when creating or editing any page, section, or component to ensure visual and copy consistency.
+alwaysApply: true
+---
+
+# Maricel Financial Solutions — Brand Guide
+
+## Brand Personality
+Professional, warm, trustworthy. Speaks to Filipino families, young professionals, and entrepreneurs. Never cold or corporate — always human and approachable.
+
+---
+
+## Colors
+
+### Primary Palette
+| Role | Hex | Usage |
+|------|-----|-------|
+| Corporate Red | `#B91F2D` | Primary brand color, section accents, borders |
+| Bright Red | `#D62B31` | Buttons, hover states, highlights, CTAs |
+| Crisp White | `#FFFFFF` | Backgrounds, text on dark, card surfaces |
+| Soft Gray | `#E9E9E9` | Section backgrounds, dividers, subtle fills |
+| Charcoal | `#2D2D2D` | Body text, secondary dark backgrounds |
+| Deep Black | `#111111` | Headings, dark section backgrounds |
+
+### Backgrounds
+| Role | Value |
+|------|-------|
+| Page background | `#FFFFFF` or `#E9E9E9` |
+| Light section | `#E9E9E9` |
+| White surface | `#FFFFFF` |
+| Dark section | `#111111` or `#2D2D2D` |
+
+### Gradients
+- **Primary CTA gradient**: `linear-gradient(135deg, #B91F2D 0%, #D62B31 100%)`
+- **Dark section bg**: `linear-gradient(135deg, #111111 0%, #2D2D2D 100%)`
+- **Hero overlay**: `linear-gradient(105deg, rgba(17,17,17,0.92) 0%, rgba(17,17,17,0.65) 75%, rgba(17,17,17,0.35) 100%)`
+- **Text gradient** (highlight words): `linear-gradient(90deg, #B91F2D 0%, #D62B31 100%)`
+
+---
+
+## Typography
+
+| Role | Font | Weight | Class |
+|------|------|--------|-------|
+| Headings | Montserrat | Bold (700) | `font-headline` |
+| Body | Open Sans | Regular (400) / SemiBold (600) | `font-body` |
+| Accent / CTA | Montserrat | ExtraBold (800) | `font-link` |
+
+### Type Scale (common)
+- H1 hero: `text-5xl sm:text-6xl lg:text-7xl font-headline`
+- H2 section: `text-4xl lg:text-5xl font-headline`
+- H3 card: `text-xl font-headline`
+- Body: `text-base lg:text-lg font-body leading-relaxed`
+- Button / CTA: `text-sm font-link font-extrabold tracking-wide uppercase`
+- Label / badge: `text-xs font-link font-semibold tracking-widest uppercase`
+
+---
+
+## Section Badges
+Every section starts with a small label above the heading:
+```tsx
+<p className="font-link text-xs font-semibold text-[#B91F2D] tracking-widest uppercase mb-3">
+  Section Label
+</p>
+```
+On dark backgrounds use `text-[#D62B31]` or `text-white/70`.
+
+---
+
+## Buttons
+
+### Primary (red)
+```tsx
+className="font-link text-sm font-extrabold uppercase bg-[#D62B31] hover:bg-[#B91F2D] text-white px-8 py-4 rounded-xl tracking-wide transition-all duration-200 hover:shadow-xl hover:shadow-[#D62B31]/30 flex items-center gap-2"
+```
+
+### Secondary (ghost — light backgrounds)
+```tsx
+className="font-link text-sm font-semibold uppercase border-2 border-[#D62B31] text-[#D62B31] hover:bg-[#D62B31] hover:text-white px-8 py-4 rounded-xl tracking-wide transition-all duration-200"
+```
+
+### Secondary (ghost — dark backgrounds)
+```tsx
+className="font-link text-sm font-semibold uppercase border border-white/25 hover:border-white/50 text-white px-8 py-4 rounded-xl tracking-wide transition-all duration-200 hover:bg-white/5"
+```
+
+Always pair a primary and secondary button together. Always include an `<ArrowRight>` icon on primary CTAs.
+
+---
+
+## Cards
+- Background: `bg-white` with `border border-[#E9E9E9]`
+- Hover: `hover:shadow-2xl hover:shadow-[#B91F2D]/10 hover:border-transparent`
+- Border radius: `rounded-2xl`
+- Padding: `p-8`
+- Top accent bar on hover: 3px red gradient that scales in from left (`from-[#B91F2D] to-[#D62B31]`)
+- Ghost background number: large, low-opacity charcoal, bottom-right of card
+
+---
+
+## Section Structure
+
+### Light section (soft gray)
+```tsx
+<section className="bg-[#E9E9E9] py-24 lg:py-32">
+```
+
+### White section
+```tsx
+<section className="bg-white py-24 lg:py-32">
+```
+
+### Dark section
+```tsx
+<section className="py-24 lg:py-32 overflow-hidden" style={{ background: 'linear-gradient(135deg, #111111 0%, #2D2D2D 100%)' }}>
+```
+
+### Full-cover image/video section
+- Always add a dark gradient overlay (`rgba(17,17,17,...)`) on top of background media
+- Minimum height: `min-h-[600px]` or `min-h-screen` for hero
+- Content always has `relative` z-index above the overlay
+
+---
+
+## Dividers Between Sections
+- **Dark → Light**: White SVG wave at the boundary
+- **Light → Dark**: Dark (`#111111`) chevron or diagonal SVG
+- Never leave a hard abrupt edge between sections with contrasting backgrounds
+
+---
+
+## Imagery
+- All human photography should feature Filipino-looking families and individuals
+- Silhouette/emotional images use warm tones (sunset, beach)
+- Professional portraits: clean, approachable, Asian/Filipino features
+- Background images always have a dark overlay for text legibility
+
+---
+
+## Do / Don't
+
+| ✅ Do | ❌ Don't |
+|-------|----------|
+| Use Corporate Red `#B91F2D` for accents and borders | Use blue — it is no longer part of this brand |
+| Use Bright Red `#D62B31` for buttons and hover states | Mix old blue variables with the new red palette |
+| Use Montserrat Bold/ExtraBold for all headings and CTAs | Use DM Serif Display — it has been replaced |
+| Use Open Sans for body copy | Use Source Sans 3 or Inter for body copy |
+| Keep section labels in red on light backgrounds | Use orange — it is no longer a brand accent |

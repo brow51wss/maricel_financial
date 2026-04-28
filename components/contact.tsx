@@ -64,32 +64,32 @@ export default function Contact() {
   }
 
   const inputBase =
-    'w-full font-body text-sm text-[#1e293b] bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#3b82f6]/40 focus:border-[#3b82f6] transition-all duration-200'
+    'w-full font-body text-sm text-[#2D2D2D] bg-[#E9E9E9] border border-[#E9E9E9] rounded-xl px-4 py-3 placeholder:text-[#6b7280] focus:outline-none focus:ring-2 focus:ring-[#D62B31]/40 focus:border-[#D62B31] transition-all duration-200'
 
   return (
     <section
       id="contact"
       className="py-24 lg:py-32 relative overflow-hidden"
-      style={{ background: 'linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #1e3a5f 100%)' }}
+      style={{ background: 'linear-gradient(135deg, #111111 0%, #2D2D2D 100%)' }}
       aria-labelledby="contact-heading"
     >
       <div
         className="absolute inset-0 pointer-events-none"
         aria-hidden="true"
         style={{
-          background: 'radial-gradient(ellipse 70% 60% at 80% 50%, rgba(59,130,246,0.1) 0%, transparent 65%)',
+          background: 'radial-gradient(ellipse 70% 60% at 80% 50%, rgba(185,31,45,0.08) 0%, transparent 65%)',
         }}
       />
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-16 lg:gap-24 items-start">
         <div className="flex flex-col gap-8">
           <div>
-            <p className="font-link text-xs font-semibold text-[#60a5fa] tracking-widest uppercase mb-3">
+            <p className="font-link text-xs font-semibold text-[#D62B31] tracking-widest uppercase mb-3">
               Get In Touch
             </p>
             <h2
               id="contact-heading"
-              className="font-headline text-4xl lg:text-5xl text-white leading-tight text-pretty"
+              className="font-headline text-4xl lg:text-5xl text-white leading-tight text-pretty font-bold"
             >
               Your Financial Future Starts with One Conversation
             </h2>
@@ -101,13 +101,13 @@ export default function Contact() {
           <ul className="flex flex-col gap-4">
             {contactInfo.map(({ icon: Icon, label, value, href }) => (
               <li key={label} className="flex items-center gap-4">
-                <div className="w-11 h-11 rounded-xl bg-[#3b82f6]/15 border border-[#3b82f6]/25 flex items-center justify-center flex-shrink-0">
-                  <Icon className="w-5 h-5 text-[#60a5fa]" aria-hidden="true" />
+                <div className="w-11 h-11 rounded-xl bg-[#D62B31]/15 border border-[#D62B31]/25 flex items-center justify-center flex-shrink-0">
+                  <Icon className="w-5 h-5 text-[#D62B31]" aria-hidden="true" />
                 </div>
                 <div>
                   <p className="font-link text-xs text-slate-400 tracking-wide">{label}</p>
                   {href ? (
-                    <a href={href} className="font-body text-sm text-slate-200 hover:text-[#60a5fa] transition-colors duration-200">
+                    <a href={href} className="font-body text-sm text-slate-200 hover:text-[#D62B31] transition-colors duration-200">
                       {value}
                     </a>
                   ) : (
@@ -120,9 +120,9 @@ export default function Contact() {
 
           <div
             className="rounded-2xl p-6"
-            style={{ background: 'rgba(96,165,250,0.08)', border: '1px solid rgba(96,165,250,0.2)' }}
+            style={{ background: 'rgba(214,43,49,0.08)', border: '1px solid rgba(214,43,49,0.2)' }}
           >
-            <p className="font-headline text-xl text-white mb-2">Ready to start?</p>
+            <p className="font-headline text-xl text-white mb-2 font-bold">Ready to start?</p>
             <p className="font-body text-sm text-slate-300 leading-relaxed">
               The best time to plan your financial future was yesterday. The second best time is today. Fill in the form and we will reach out within 24 hours.
             </p>
@@ -131,27 +131,27 @@ export default function Contact() {
 
         <div
           className="rounded-3xl p-8 lg:p-10"
-          style={{ background: 'rgba(255,255,255,0.97)', border: '1px solid rgba(96,165,250,0.15)' }}
+          style={{ background: 'rgba(255,255,255,0.97)', border: '1px solid rgba(214,43,49,0.15)' }}
         >
           {status === 'success' ? (
             <div className="flex flex-col items-center justify-center text-center gap-4 py-16">
-              <div className="w-16 h-16 rounded-full bg-[#eff6ff] flex items-center justify-center">
-                <CheckCircle2 className="w-8 h-8 text-[#3b82f6]" aria-hidden="true" />
+              <div className="w-16 h-16 rounded-full bg-[#fff0f0] flex items-center justify-center">
+                <CheckCircle2 className="w-8 h-8 text-[#D62B31]" aria-hidden="true" />
               </div>
-              <h3 className="font-headline text-2xl text-[#1e293b]">Message Sent!</h3>
-              <p className="font-body text-sm text-slate-500 max-w-xs leading-relaxed">
+              <h3 className="font-headline text-2xl text-[#111111] font-bold">Message Sent!</h3>
+              <p className="font-body text-sm text-[#6b7280] max-w-xs leading-relaxed">
                 Thank you for reaching out. Marlon will personally get back to you within 24 hours.
               </p>
               <button
                 onClick={() => setStatus('idle')}
-                className="mt-2 font-link text-sm font-semibold text-[#3b82f6] hover:text-[#1e293b] transition-colors duration-200"
+                className="mt-2 font-link text-sm font-semibold text-[#D62B31] hover:text-[#111111] transition-colors duration-200"
               >
                 Send Another Message
               </button>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="flex flex-col gap-5" noValidate>
-              <h3 className="font-headline text-2xl text-[#1e293b] mb-1">Book a Free Consultation</h3>
+              <h3 className="font-headline text-2xl text-[#111111] mb-1 font-bold">Book a Free Consultation</h3>
 
               <div className="grid sm:grid-cols-2 gap-4">
                 <div>
@@ -237,7 +237,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={status === 'loading'}
-                className="w-full font-link text-sm font-semibold bg-[#3b82f6] hover:bg-[#1e293b] text-white py-4 rounded-xl transition-all duration-200 hover:shadow-lg hover:shadow-[#3b82f6]/25 flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed tracking-wide"
+                className="w-full font-link text-sm font-extrabold uppercase bg-[#D62B31] hover:bg-[#B91F2D] text-white py-4 rounded-xl transition-all duration-200 hover:shadow-lg hover:shadow-[#D62B31]/25 flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed tracking-wide"
               >
                 {status === 'loading' ? (
                   <>
@@ -252,7 +252,7 @@ export default function Contact() {
                 )}
               </button>
 
-              <p className="font-body text-xs text-slate-400 text-center leading-relaxed">
+              <p className="font-body text-xs text-[#6b7280] text-center leading-relaxed">
                 By submitting this form, you agree to be contacted by our team. We respect your privacy and will never share your information.
               </p>
             </form>

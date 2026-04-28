@@ -53,13 +53,13 @@ const testimonials = [
 
 const [featured, ...rest] = testimonials
 
-function StarRow({ rating, dark = false }: { rating: number; dark?: boolean }) {
+function StarRow({ rating }: { rating: number }) {
   return (
     <div className="flex items-center gap-1" aria-label={`${rating} out of 5 stars`}>
       {Array.from({ length: rating }).map((_, i) => (
         <Star
           key={i}
-          className="w-4 h-4 fill-[#f97316] text-[#f97316]"
+          className="w-4 h-4 fill-[#D62B31] text-[#D62B31]"
           aria-hidden="true"
         />
       ))}
@@ -71,43 +71,43 @@ export default function Testimonials() {
   return (
     <section
       id="testimonials"
-      className="py-24 lg:py-32 section-surface overflow-hidden"
+      className="py-24 lg:py-32 bg-white overflow-hidden"
       aria-labelledby="testimonials-heading"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         {/* Section header */}
         <div className="text-center mb-16 max-w-2xl mx-auto">
-          <p className="font-link text-xs font-semibold text-[#3b82f6] tracking-widest uppercase mb-3">
+          <p className="font-link text-xs font-semibold text-[#B91F2D] tracking-widest uppercase mb-3">
             Client Stories
           </p>
           <h2
             id="testimonials-heading"
-            className="font-headline text-4xl lg:text-5xl text-[#1e293b] leading-tight text-balance"
+            className="font-headline text-4xl lg:text-5xl text-[#111111] leading-tight text-balance font-bold"
           >
             Real People. Real Results.
           </h2>
-          <p className="font-body text-slate-500 text-base leading-relaxed mt-4">
+          <p className="font-body text-[#6b7280] text-base leading-relaxed mt-4">
             The measure of our work is the peace of mind and progress our clients experience every single day.
           </p>
         </div>
 
-        {/* Featured testimonial — Babun-style full-width dark card */}
+        {/* Featured testimonial */}
         <article
           className="relative rounded-2xl p-10 lg:p-14 mb-8 overflow-hidden"
-          style={{ background: 'linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%)' }}
+          style={{ background: 'linear-gradient(135deg, #111111 0%, #2D2D2D 100%)' }}
         >
           {/* Dot-grid texture */}
           <div
             className="absolute inset-0 pointer-events-none"
             aria-hidden="true"
             style={{
-              backgroundImage: 'radial-gradient(rgba(96,165,250,0.09) 1px, transparent 1px)',
+              backgroundImage: 'radial-gradient(rgba(185,31,45,0.09) 1px, transparent 1px)',
               backgroundSize: '24px 24px',
             }}
           />
           {/* Large decorative quote mark */}
           <span
-            className="absolute top-6 right-10 font-headline text-[10rem] leading-none text-white/[0.05] select-none pointer-events-none"
+            className="absolute top-6 right-10 font-headline text-[10rem] leading-none text-white/[0.05] select-none pointer-events-none font-bold"
             aria-hidden="true"
           >
             &ldquo;
@@ -115,9 +115,9 @@ export default function Testimonials() {
 
           <div className="relative grid lg:grid-cols-[1fr_auto] gap-10 items-end">
             <div className="flex flex-col gap-6">
-              <StarRow rating={featured.rating} dark />
+              <StarRow rating={featured.rating} />
               <blockquote>
-                <p className="font-headline text-2xl lg:text-3xl text-white leading-snug text-pretty">
+                <p className="font-headline text-2xl lg:text-3xl text-white leading-snug text-pretty font-bold">
                   &ldquo;{featured.quote}&rdquo;
                 </p>
               </blockquote>
@@ -127,7 +127,7 @@ export default function Testimonials() {
                   alt={`Portrait of ${featured.name}`}
                   width={48}
                   height={48}
-                  className="w-12 h-12 rounded-full object-cover border-2 border-[#3b82f6]/50"
+                  className="w-12 h-12 rounded-full object-cover border-2 border-[#D62B31]/50"
                 />
                 <div>
                   <p className="font-link text-sm font-semibold text-white">{featured.name}</p>
@@ -141,8 +141,8 @@ export default function Testimonials() {
               className="flex-shrink-0 flex flex-col items-center justify-center text-center rounded-2xl px-8 py-6 border border-white/10"
               style={{ background: 'rgba(255,255,255,0.05)' }}
             >
-              <span className="font-headline text-5xl text-white">5.00</span>
-              <StarRow rating={5} dark />
+              <span className="font-headline text-5xl text-white font-bold">5.00</span>
+              <StarRow rating={5} />
               <span className="font-body text-xs text-slate-400 mt-2">27k+ Reviews</span>
             </div>
           </div>
@@ -153,11 +153,11 @@ export default function Testimonials() {
           {rest.map(({ name, role, avatar, rating, quote }) => (
             <article
               key={name}
-              className="break-inside-avoid bg-white rounded-2xl p-7 border border-slate-100 hover:border-[#3b82f6]/20 hover:shadow-xl hover:shadow-[#3b82f6]/6 transition-all duration-300"
+              className="break-inside-avoid bg-white rounded-2xl p-7 border border-[#E9E9E9] hover:border-[#D62B31]/20 hover:shadow-xl hover:shadow-[#D62B31]/6 transition-all duration-300"
             >
               <StarRow rating={rating} />
               <blockquote className="mt-4 mb-6">
-                <p className="font-body text-slate-600 text-sm leading-relaxed">&ldquo;{quote}&rdquo;</p>
+                <p className="font-body text-[#6b7280] text-sm leading-relaxed">&ldquo;{quote}&rdquo;</p>
               </blockquote>
               <div className="flex items-center gap-3">
                 <img
@@ -165,10 +165,10 @@ export default function Testimonials() {
                   alt={`Portrait of ${name}`}
                   width={40}
                   height={40}
-                  className="w-10 h-10 rounded-full object-cover border-2 border-[#dbeafe]"
+                  className="w-10 h-10 rounded-full object-cover border-2 border-[#fde8e8]"
                 />
                 <div>
-                  <p className="font-link text-sm font-semibold text-[#1e293b]">{name}</p>
+                  <p className="font-link text-sm font-semibold text-[#111111]">{name}</p>
                   <p className="font-body text-xs text-slate-400">{role}</p>
                 </div>
               </div>

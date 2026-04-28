@@ -20,48 +20,48 @@ export default function About() {
         <div className="relative order-2 lg:order-1">
           <div className="relative">
             <img
-              src="https://images.unsplash.com/photo-1648577736128-2dea491616ea?w=1120&h=1320&q=80&auto=format&fit=crop"
-              alt="Marlon Sarmiento, financial advisor at Maricel Financial Solutions"
+              src="/about-team.webp"
+              alt="The Maricel Financial Solutions team — licensed advisors serving Filipino families"
               width={560}
-              height={660}
-              className="rounded-2xl w-full object-cover shadow-2xl shadow-[#1e293b]/20"
-              style={{ border: '1px solid rgba(30,41,59,0.08)' }}
+              height={420}
+              className="rounded-2xl w-full object-cover shadow-2xl shadow-black/20"
+              style={{ border: '1px solid rgba(17,17,17,0.08)' }}
             />
             <div
               className="absolute -bottom-8 -right-8 rounded-2xl p-6 shadow-xl"
-              style={{ background: '#1e293b', border: '1px solid rgba(96,165,250,0.2)' }}
+              style={{ background: '#111111', border: '1px solid rgba(214,43,49,0.2)' }}
             >
               <p className="font-link text-xs text-slate-400 tracking-widest uppercase mb-1">
-                Led By
+                Our Team
               </p>
-              <p className="font-headline text-xl text-white">Marlon Sarmiento</p>
-              <p className="font-link text-sm text-[#60a5fa] mt-1">Founder & Financial Advisor</p>
+              <p className="font-headline text-xl text-white font-bold">Licensed Advisors</p>
+              <p className="font-link text-sm text-[#D62B31] mt-1">Here for you every step of the way</p>
             </div>
           </div>
           <div
             className="absolute top-10 -left-6 w-36 h-36 rounded-full pointer-events-none"
             aria-hidden="true"
             style={{
-              background: 'radial-gradient(circle, rgba(59,130,246,0.12) 0%, transparent 70%)',
+              background: 'radial-gradient(circle, rgba(185,31,45,0.10) 0%, transparent 70%)',
             }}
           />
         </div>
 
         <div className="flex flex-col gap-8 order-1 lg:order-2">
           <div>
-            <p className="font-link text-xs font-semibold text-[#3b82f6] tracking-widest uppercase mb-3">
+            <p className="font-link text-xs font-semibold text-[#B91F2D] tracking-widest uppercase mb-3">
               Our Story
             </p>
             <h2
               id="about-heading"
-              className="font-headline text-4xl lg:text-5xl text-[#1e293b] leading-tight text-pretty mb-6"
+              className="font-headline text-4xl lg:text-5xl text-[#111111] leading-tight text-pretty mb-6 font-bold"
             >
               Relationships Over Transactions. Always.
             </h2>
-            <p className="font-body text-slate-500 text-base leading-relaxed mb-4">
+            <p className="font-body text-[#6b7280] text-base leading-relaxed mb-4">
               Maricel Financial Solutions was founded with one belief: every family deserves access to the same quality of financial guidance as the wealthy. We serve young professionals, entrepreneurs, and growing families who earn consistently but need structured planning to build real, lasting security.
             </p>
-            <p className="font-body text-slate-500 text-base leading-relaxed">
+            <p className="font-body text-[#6b7280] text-base leading-relaxed">
               Our mission is simple — to help you build, protect, and grow your wealth through honest advice, personalized strategies, and unwavering support at every stage of your life&apos;s journey.
             </p>
           </div>
@@ -70,10 +70,10 @@ export default function About() {
             {values.map((value) => (
               <li key={value} className="flex items-start gap-3">
                 <CheckCircle2
-                  className="w-5 h-5 text-[#3b82f6] flex-shrink-0 mt-0.5"
+                  className="w-5 h-5 text-[#D62B31] flex-shrink-0 mt-0.5"
                   aria-hidden="true"
                 />
-                <span className="font-body text-sm text-slate-600 leading-relaxed">{value}</span>
+                <span className="font-body text-sm text-[#2D2D2D] leading-relaxed">{value}</span>
               </li>
             ))}
           </ul>
@@ -90,7 +90,7 @@ export default function About() {
           className="w-full block"
           style={{ height: '80px' }}
         >
-          <path d="M0,0 L720,80 L1440,0 L1440,80 L0,80 Z" fill="#0f172a" />
+          <path d="M0,0 L720,80 L1440,0 L1440,80 L0,80 Z" fill="#111111" />
         </svg>
       </div>
     </section>

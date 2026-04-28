@@ -4,41 +4,41 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #f8fafc;
-  --foreground: #1e293b;
+  --background: #ffffff;
+  --foreground: #2D2D2D;
   --card: #ffffff;
-  --card-foreground: #1e293b;
+  --card-foreground: #2D2D2D;
   --popover: #ffffff;
-  --popover-foreground: #1e293b;
-  --primary: #3b82f6;
+  --popover-foreground: #2D2D2D;
+  --primary: #D62B31;
   --primary-foreground: #ffffff;
-  --secondary: #1e293b;
+  --secondary: #2D2D2D;
   --secondary-foreground: #ffffff;
-  --muted: #e2e8f0;
-  --muted-foreground: #64748b;
-  --accent: #60a5fa;
-  --accent-foreground: #1e293b;
+  --muted: #E9E9E9;
+  --muted-foreground: #6b7280;
+  --accent: #B91F2D;
+  --accent-foreground: #ffffff;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: #e2e8f0;
-  --input: #e2e8f0;
-  --ring: #3b82f6;
+  --border: #E9E9E9;
+  --input: #E9E9E9;
+  --ring: #D62B31;
   --radius: 0.625rem;
 
-  --brand-primary: #3b82f6;
-  --brand-dark: #1e293b;
-  --brand-accent: #60a5fa;
-  --brand-light: #f8fafc;
+  --brand-primary: #D62B31;
+  --brand-dark: #111111;
+  --brand-accent: #B91F2D;
+  --brand-light: #E9E9E9;
   --brand-surface: #ffffff;
-  --brand-surface-alt: #f1f5f9;
+  --brand-surface-alt: #E9E9E9;
   --brand-glass: rgba(255,255,255,0.08);
-  --brand-glass-border: rgba(96,165,250,0.25);
+  --brand-glass-border: rgba(214,43,49,0.25);
 }
 
 @theme inline {
-  --font-sans: var(--font-sans, 'Source Sans 3', 'Helvetica Neue', sans-serif);
-  --font-serif: var(--font-serif, 'DM Serif Display', Georgia, serif);
-  --font-inter: var(--font-inter, 'Inter', sans-serif);
+  --font-sans: var(--font-sans, 'Open Sans', 'Helvetica Neue', sans-serif);
+  --font-serif: var(--font-serif, 'Montserrat', sans-serif);
+  --font-inter: var(--font-serif, 'Montserrat', sans-serif);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -100,21 +100,21 @@
     border: 1px solid var(--brand-glass-border);
   }
   .text-gradient {
-    background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+    background: linear-gradient(135deg, #B91F2D 0%, #D62B31 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
   .section-dark {
-    background-color: var(--brand-dark);
+    background-color: #111111;
     color: #ffffff;
   }
   .section-light {
-    background-color: var(--brand-light);
-    color: var(--brand-dark);
+    background-color: #E9E9E9;
+    color: #111111;
   }
   .section-surface {
     background-color: var(--brand-surface);
-    color: var(--brand-dark);
+    color: #2D2D2D;
   }
 }

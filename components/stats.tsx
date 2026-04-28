@@ -7,21 +7,21 @@ const stats = [
 
 export default function Stats() {
   return (
-    <section className="bg-white border-b border-slate-100" aria-label="Company statistics">
+    <section className="bg-white border-b border-[#E9E9E9]" aria-label="Company statistics">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
-        <div className="grid grid-cols-2 lg:grid-cols-4 divide-x divide-slate-100">
+        <div className="grid grid-cols-2 lg:grid-cols-4 divide-x divide-[#E9E9E9]">
           {stats.map(({ value, label, sub }) => (
             <div
               key={label}
-              className="group flex flex-col items-center text-center gap-1.5 px-6 py-14 hover:bg-slate-50/60 transition-colors duration-300"
+              className="group flex flex-col items-center text-center gap-1.5 px-6 py-14 hover:bg-[#E9E9E9]/40 transition-colors duration-300"
             >
-              <span className="font-headline text-5xl lg:text-6xl text-[#1e293b] leading-none group-hover:text-[#3b82f6] transition-colors duration-300">
+              <span className="font-headline text-5xl lg:text-6xl text-[#111111] leading-none group-hover:text-[#D62B31] transition-colors duration-300 font-bold">
                 {value}
               </span>
-              <span className="font-link text-sm font-semibold text-[#3b82f6] tracking-wide mt-3">
+              <span className="font-link text-sm font-semibold text-[#D62B31] tracking-wide mt-3">
                 {label}
               </span>
-              <span className="font-body text-xs text-slate-400">{sub}</span>
+              <span className="font-body text-xs text-[#6b7280]">{sub}</span>
             </div>
           ))}
         </div>

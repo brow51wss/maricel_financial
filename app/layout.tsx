@@ -1,23 +1,17 @@
 import type { Metadata } from 'next'
-import { DM_Serif_Display, Source_Sans_3, Inter } from 'next/font/google'
+import { Montserrat, Open_Sans } from 'next/font/google'
 import './globals.css'
 
-const dmSerifDisplay = DM_Serif_Display({
+const montserrat = Montserrat({
   subsets: ['latin'],
-  weight: ['400'],
+  weight: ['400', '600', '700', '800'],
   variable: '--font-serif',
 })
 
-const sourceSans3 = Source_Sans_3({
+const openSans = Open_Sans({
   subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
+  weight: ['400', '600', '700'],
   variable: '--font-sans',
-})
-
-const inter = Inter({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
-  variable: '--font-inter',
 })
 
 const siteUrl = 'https://maricelfinancialsolutions.com'
@@ -85,7 +79,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${dmSerifDisplay.variable} ${sourceSans3.variable} ${inter.variable} bg-brand-dark`}>
+      <html lang="en" className={`${montserrat.variable} ${openSans.variable} bg-[#111111]`}>
       <head>
         <title>Maricel Financial Solutions | Personalized Financial Planning & Insurance</title>
         <meta
@@ -93,7 +87,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           content="Maricel Financial Solutions helps individuals and families in the Philippines build, protect, and grow their wealth through personalized financial planning, life insurance, investments, and retirement strategies."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
-        <meta name="theme-color" content="#1e293b" />
+        <meta name="theme-color" content="#111111" />
         <link rel="canonical" href={siteUrl} />
         <link
           rel="icon"

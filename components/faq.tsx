@@ -41,7 +41,7 @@ export default function FAQ() {
     <section
       id="faq"
       className="py-24 lg:py-32"
-      style={{ background: 'linear-gradient(180deg, #f1f5f9 0%, #f8fafc 100%)' }}
+      style={{ background: 'linear-gradient(180deg, #E9E9E9 0%, #ffffff 100%)' }}
       aria-labelledby="faq-heading"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
@@ -50,12 +50,12 @@ export default function FAQ() {
           {/* Left — accordion */}
           <div>
             <div className="mb-12">
-              <p className="font-link text-xs font-semibold text-[#3b82f6] tracking-widest uppercase mb-3">
+              <p className="font-link text-xs font-semibold text-[#B91F2D] tracking-widest uppercase mb-3">
                 Questions & Answers
               </p>
               <h2
                 id="faq-heading"
-                className="font-headline text-4xl lg:text-5xl text-[#1e293b] leading-tight text-balance"
+                className="font-headline text-4xl lg:text-5xl text-[#111111] leading-tight text-balance font-bold"
               >
                 Frequently Asked Questions
               </h2>
@@ -65,7 +65,7 @@ export default function FAQ() {
               {faqs.map(({ q, a }, i) => (
                 <div
                   key={i}
-                  className="bg-white rounded-2xl border border-slate-100 overflow-hidden"
+                  className="bg-white rounded-2xl border border-[#E9E9E9] overflow-hidden"
                 >
                   <dt>
                     <button
@@ -74,11 +74,11 @@ export default function FAQ() {
                       aria-expanded={open === i}
                       aria-controls={`faq-answer-${i}`}
                     >
-                      <span className="font-link text-sm font-semibold text-[#1e293b] leading-snug group-hover:text-[#3b82f6] transition-colors duration-200">
+                      <span className="font-link text-sm font-semibold text-[#111111] leading-snug group-hover:text-[#D62B31] transition-colors duration-200">
                         {q}
                       </span>
                       <ChevronDown
-                        className={`w-5 h-5 text-[#3b82f6] flex-shrink-0 transition-transform duration-300 ${
+                        className={`w-5 h-5 text-[#D62B31] flex-shrink-0 transition-transform duration-300 ${
                           open === i ? 'rotate-180' : ''
                         }`}
                         aria-hidden="true"
@@ -91,7 +91,7 @@ export default function FAQ() {
                       open === i ? 'max-h-60 opacity-100' : 'max-h-0 opacity-0'
                     }`}
                   >
-                    <p className="font-body text-sm text-slate-500 leading-relaxed px-7 pb-5">{a}</p>
+                    <p className="font-body text-sm text-[#6b7280] leading-relaxed px-7 pb-5">{a}</p>
                   </dd>
                 </div>
               ))}
@@ -101,10 +101,10 @@ export default function FAQ() {
           {/* Right — sticky image panel */}
           <div className="hidden lg:block">
             <div className="sticky top-28 flex flex-col gap-5">
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl shadow-slate-200">
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl shadow-[#E9E9E9]">
                 <img
-                  src="https://images.unsplash.com/photo-1596034533311-e9b93d5ba017?w=840&h=1000&q=80&auto=format&fit=crop"
-                  alt="Filipino couple reviewing their financial plan together"
+                  src="/faq-family.webp"
+                  alt="Filipino family smiling together — protected by Maricel Financial Solutions"
                   width={420}
                   height={500}
                   className="w-full object-cover"
@@ -113,13 +113,13 @@ export default function FAQ() {
                 <div
                   className="absolute bottom-0 left-0 right-0 p-6"
                   style={{
-                    background: 'linear-gradient(to top, rgba(15,23,42,0.90) 0%, transparent 100%)',
+                    background: 'linear-gradient(to top, rgba(17,17,17,0.90) 0%, transparent 100%)',
                   }}
                 >
-                  <p className="font-headline text-lg text-white leading-snug">
+                  <p className="font-headline text-lg text-white leading-snug font-bold">
                     "Every question deserves an honest answer."
                   </p>
-                  <p className="font-link text-xs text-[#60a5fa] mt-1 tracking-wide">
+                  <p className="font-link text-xs text-[#D62B31] mt-1 tracking-wide">
                     — Marlon Sarmiento, Financial Advisor
                   </p>
                 </div>
@@ -128,11 +128,11 @@ export default function FAQ() {
               {/* Quick CTA under the image */}
               <a
                 href="#contact"
-                className="group flex items-center justify-between gap-4 bg-[#3b82f6] hover:bg-[#2563eb] rounded-2xl px-6 py-5 transition-all duration-200 hover:shadow-xl hover:shadow-[#3b82f6]/30"
+                className="group flex items-center justify-between gap-4 bg-[#D62B31] hover:bg-[#B91F2D] rounded-2xl px-6 py-5 transition-all duration-200 hover:shadow-xl hover:shadow-[#D62B31]/30"
               >
                 <div>
                   <p className="font-link text-sm font-bold text-white tracking-wide">Still have questions?</p>
-                  <p className="font-body text-xs text-blue-200 mt-0.5">Book a free consultation — we'll answer everything.</p>
+                  <p className="font-body text-xs text-red-200 mt-0.5">Book a free consultation — we'll answer everything.</p>
                 </div>
                 <ChevronDown className="w-5 h-5 text-white -rotate-90 group-hover:translate-x-1 transition-transform duration-200 flex-shrink-0" aria-hidden="true" />
               </a>
