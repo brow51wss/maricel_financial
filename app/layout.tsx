@@ -36,16 +36,19 @@ export const metadata: Metadata = {
     description:
       'Helping Filipino families secure their future through smart insurance and financial planning. AIA Philippines Unit Manager | Licensed Financial Advisor | Protection | Investment | Health Coverage.',
     siteName: 'Maricel Financial Solutions',
-    images: [{ url: 'https://placehold.co/1200x630/1e293b/60a5fa?text=Maricel+Financial+Solutions', width: 1200, height: 630 }],
+    images: [{ url: `${siteUrl}/og-image.png`, width: 1024, height: 537, alt: 'FA Maricel Escobido — AIA Philippines Unit Manager' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Maricel Financial Solutions | Personalized Financial Planning & Insurance',
     description:
       'Helping Filipino families secure their future through smart insurance and financial planning. AIA Philippines Unit Manager | Licensed Financial Advisor | Protection | Investment | Health Coverage.',
-    images: ['https://placehold.co/1200x630/1e293b/60a5fa?text=Maricel+Financial+Solutions'],
+    images: [`${siteUrl}/og-image.png`],
   },
-    generator: 'v0.app'
+  icons: {
+    icon: '/icon.png',
+    apple: '/apple-touch-icon.png',
+  },
 }
 
 const jsonLd = {
