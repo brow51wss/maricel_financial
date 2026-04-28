@@ -108,13 +108,14 @@ export default function Services() {
               </div>
               <h3 className="font-headline text-xl text-[#111111] mb-3 leading-snug relative z-10 font-bold">{title}</h3>
               <p className="font-body text-[#6b7280] text-sm leading-relaxed relative z-10">{description}</p>
-
+              {/* 
               <div className="mt-6 flex items-center gap-2.5 font-link text-sm font-semibold text-[#D62B31] group-hover:text-[#111111] transition-colors duration-200 relative z-10">
                 <span>Learn More</span>
                 <span className="w-6 h-6 rounded-full border-2 border-current flex items-center justify-center group-hover:bg-[#111111] group-hover:border-[#111111] group-hover:text-white transition-all duration-200">
                   <ArrowRight className="w-3 h-3" aria-hidden="true" />
                 </span>
               </div>
+              */}
             </article>
           ))}
         </div>
