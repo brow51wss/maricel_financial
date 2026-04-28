@@ -96,31 +96,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
         <meta name="theme-color" content="#111111" />
         <link rel="canonical" href={siteUrl} />
-        <link
-          rel="icon"
-          href="https://fwndqprdqitzrprauvqy.supabase.co/storage/v1/object/public/brand-uploads/uploads/favicon/varakit-favicon.png"
-        />
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/icon.png" type="image/png" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content={siteUrl} />
         <meta property="og:title" content="Maricel Financial Solutions | Personalized Financial Planning & Insurance" />
-        <meta
-          property="og:description"
-          content="Helping individuals and families build, protect, and grow their wealth through personalized financial planning, life insurance, investments, and retirement strategies."
-        />
-        <meta
-          property="og:image"
-          content="https://placehold.co/1200x630/1e293b/60a5fa?text=Maricel+Financial+Solutions"
-        />
+        <meta property="og:description" content="Helping Filipino families secure their future through smart insurance and financial planning. AIA Philippines Unit Manager | Licensed Financial Advisor | Protection | Investment | Health Coverage." />
+        <meta property="og:image" content={`${siteUrl}/og-image.png`} />
+        <meta property="og:image:width" content="1024" />
+        <meta property="og:image:height" content="537" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Maricel Financial Solutions | Personalized Financial Planning & Insurance" />
-        <meta
-          name="twitter:description"
-          content="Helping individuals and families build, protect, and grow their wealth through personalized financial planning, life insurance, investments, and retirement strategies."
-        />
-        <meta
-          name="twitter:image"
-          content="https://placehold.co/1200x630/1e293b/60a5fa?text=Maricel+Financial+Solutions"
-        />
+        <meta name="twitter:description" content="Helping Filipino families secure their future through smart insurance and financial planning. AIA Philippines Unit Manager | Licensed Financial Advisor | Protection | Investment | Health Coverage." />
+        <meta name="twitter:image" content={`${siteUrl}/og-image.png`} />
         <script
           id="json-ld-schema"
           type="application/ld+json"
