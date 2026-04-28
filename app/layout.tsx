@@ -14,7 +14,7 @@ const openSans = Open_Sans({
   variable: '--font-sans',
 })
 
-const siteUrl = 'https://maricelfinancialsolutions.com'
+const siteUrl = 'https://www.maricelfinancial.com'
 
 export const metadata: Metadata = {
   title: 'Maricel Financial Solutions | Personalized Financial Planning & Insurance',
