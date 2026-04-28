@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Montserrat, Open_Sans } from 'next/font/google'
+import Script from 'next/script'
 import './globals.css'
 
 const montserrat = Montserrat({
@@ -115,6 +116,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        {/* Google Analytics */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-RQSSKYG1PW"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-RQSSKYG1PW');
+          `}
+        </Script>
       </head>
       <body className="font-sans antialiased overflow-x-hidden">{children}</body>
     </html>
