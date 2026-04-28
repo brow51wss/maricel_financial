@@ -60,7 +60,9 @@ export default function WhyUs() {
             </h2>
           </div>
           <a
-            href="#contact"
+            href="https://cal.com/maricelescobido/free-consultation"
+            target="_blank"
+            rel="noopener noreferrer"
             className="group inline-flex items-center gap-3 font-link text-sm font-semibold text-white border border-white/20 hover:border-[#D62B31]/50 hover:bg-white/5 px-6 py-3.5 rounded-xl transition-all duration-200 w-fit"
           >
             Schedule an Appointment

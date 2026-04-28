@@ -7,20 +7,20 @@ const contactInfo = [
   {
     icon: Phone,
     label: 'Phone',
-    value: '+1 (808) 384-6083',
-    href: 'tel:+18083846083',
+    value: '0908 874 0218',
+    href: 'tel:+639088740218',
   },
   {
     icon: Mail,
     label: 'Email',
-    value: 'brow5187+maricelfinancial@gmail.com',
-    href: 'mailto:brow5187+maricelfinancial@gmail.com',
+    value: 'maricel-l.escobido@aia.com.ph',
+    href: 'mailto:maricel-l.escobido@aia.com.ph',
   },
   {
     icon: MapPin,
-    label: 'Service Area',
-    value: 'Philippines & US-based Clients',
-    href: null,
+    label: 'Address',
+    value: 'Heritage Homes, Marilao, Philippines 3019',
+    href: 'https://maps.app.goo.gl/KSrhCxwuvMFbE7518',
   },
 ]
 
@@ -47,7 +47,7 @@ export default function Contact() {
         mode: 'cors',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          adminEmail: 'brow5187+maricelfinancial@gmail.com',
+          adminEmail: 'maricel-l.escobido@aia.com.ph',
           formData: form,
           userId: 'c79328c9-fb6b-4b45-bc2f-7adbed8c8a70',
         }),

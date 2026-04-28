@@ -59,11 +59,22 @@ export default function About() {
               Relationships Over Transactions. Always.
             </h2>
             <p className="font-body text-[#6b7280] text-base leading-relaxed mb-4">
-              Maricel Financial Solutions was founded with one belief: every family deserves access to the same quality of financial guidance as the wealthy. We serve young professionals, entrepreneurs, and growing families who earn consistently but need structured planning to build real, lasting security.
+              Maricel Escobido is an AIA Philippines Unit Manager and Licensed Financial Advisor dedicated to helping Filipino families secure their future through smart insurance and financial planning. With deep expertise in protection, investment, and health coverage, she brings clarity and confidence to every financial decision.
             </p>
-            <p className="font-body text-[#6b7280] text-base leading-relaxed">
-              Our mission is simple — to help you build, protect, and grow your wealth through honest advice, personalized strategies, and unwavering support at every stage of your life&apos;s journey.
+            <p className="font-body text-[#6b7280] text-base leading-relaxed mb-6">
+              Her mission is simple — to make quality financial guidance accessible to every family, not just the wealthy. Whether you&apos;re just starting out or planning for retirement, Maricel builds strategies around your real goals, your real life.
             </p>
+            <div className="flex flex-wrap gap-2">
+              {['Protection', 'Investment', 'Health Coverage', 'AIA Philippines', 'Licensed Advisor'].map((tag) => (
+                <span
+                  key={tag}
+                  className="font-link text-[11px] font-semibold tracking-wide uppercase px-3 py-1.5 rounded-full"
+                  style={{ background: 'rgba(214,43,49,0.08)', color: '#B91F2D', border: '1px solid rgba(214,43,49,0.18)' }}
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
           </div>
 
           <ul className="grid sm:grid-cols-2 gap-3" aria-label="Our core values">

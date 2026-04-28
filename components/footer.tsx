@@ -1,4 +1,4 @@
-import { Phone, Mail } from 'lucide-react'
+import { Phone, Mail, MapPin } from 'lucide-react'
 
 const services = [
   'Life Insurance',
@@ -28,33 +28,42 @@ export default function Footer() {
       aria-label="Site footer"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-16 border-b border-white/8">
-          <div className="flex flex-col gap-5 lg:col-span-1">
+        <div className="grid md:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1.5fr] gap-x-6 gap-y-10 pb-16 border-b border-white/8">
+          <div className="flex flex-col gap-5">
             <img
-              src="/logo.webp"
+              src="/logo.png"
               alt="FA Maricel Escobido — Unit Manager, AIA Philippines"
-              className="h-12 w-auto"
-              style={{ mixBlendMode: 'lighten' }}
+              className="h-24 w-auto object-contain object-left"
             />
             <p className="font-body text-sm text-slate-400 leading-relaxed max-w-xs">
-              Helping individuals and families in the Philippines build, protect, and grow their wealth through personalized financial planning.
+              Helping Filipino families secure their future through smart insurance and financial planning. AIA Philippines Unit Manager | Licensed Financial Advisor.
             </p>
             <div className="flex flex-col gap-3 mt-1">
               <a
-                href="tel:+18083846083"
+                href="tel:+639088740218"
                 className="flex items-center gap-2.5 font-link text-sm text-slate-400 hover:text-[#D62B31] transition-colors duration-200"
-                aria-label="Call us at +1 808 384 6083"
+                aria-label="Call Maricel at 0908 874 0218"
               >
                 <Phone className="w-4 h-4 text-[#D62B31]" aria-hidden="true" />
-                +1 (808) 384-6083
+                0908 874 0218
               </a>
               <a
-                href="mailto:brow5187+maricelfinancial@gmail.com"
+                href="mailto:maricel-l.escobido@aia.com.ph"
                 className="flex items-center gap-2.5 font-link text-sm text-slate-400 hover:text-[#D62B31] transition-colors duration-200 break-all"
-                aria-label="Email us"
+                aria-label="Email Maricel"
               >
                 <Mail className="w-4 h-4 text-[#D62B31] flex-shrink-0" aria-hidden="true" />
-                brow5187+maricelfinancial@gmail.com
+                maricel-l.escobido@aia.com.ph
+              </a>
+              <a
+                href="https://maps.app.goo.gl/KSrhCxwuvMFbE7518"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2.5 font-link text-sm text-slate-400 hover:text-[#D62B31] transition-colors duration-200"
+                aria-label="View on Google Maps"
+              >
+                <MapPin className="w-4 h-4 text-[#D62B31] flex-shrink-0" aria-hidden="true" />
+                Heritage Homes, Marilao, Philippines 3019
               </a>
             </div>
           </div>
@@ -103,7 +112,9 @@ export default function Footer() {
               Take the first step toward financial security. Our first consultation is completely free.
             </p>
             <a
-              href="#contact"
+              href="https://cal.com/maricelescobido/free-consultation"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex font-link text-sm font-extrabold uppercase bg-[#D62B31] hover:bg-[#B91F2D] text-white px-6 py-3 rounded-xl transition-all duration-200 hover:shadow-lg hover:shadow-[#D62B31]/25 tracking-wide"
             >
               Book Now
@@ -118,12 +129,12 @@ export default function Footer() {
           <p className="font-body text-xs text-slate-600">
             Designed &amp; developed by{' '}
             <a
-              href="https://varakit.com"
+              href="https://www.dumlaoandco.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate-400 hover:text-[#D62B31] transition-colors duration-200"
             >
-              varakit.com
+              Dumlao &amp; Co Productions
             </a>
           </p>
         </div>

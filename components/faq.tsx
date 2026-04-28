@@ -120,14 +120,16 @@ export default function FAQ() {
                     "Every question deserves an honest answer."
                   </p>
                   <p className="font-link text-xs text-[#D62B31] mt-1 tracking-wide">
-                    — Marlon Sarmiento, Financial Advisor
+                    — Maricel Escobido, Financial Advisor
                   </p>
                 </div>
               </div>
 
               {/* Quick CTA under the image */}
               <a
-                href="#contact"
+                href="https://cal.com/maricelescobido/free-consultation"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="group flex items-center justify-between gap-4 bg-[#D62B31] hover:bg-[#B91F2D] rounded-2xl px-6 py-5 transition-all duration-200 hover:shadow-xl hover:shadow-[#D62B31]/30"
               >
                 <div>

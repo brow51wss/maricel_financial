@@ -47,7 +47,7 @@ export default function FamilyCta() {
 
         <div className="flex flex-col sm:flex-row gap-4 pt-2">
           <button
-            onClick={() => handleScroll('#contact')}
+            onClick={() => window.open('https://cal.com/maricelescobido/free-consultation', '_blank')}
             className="group font-link text-sm font-extrabold uppercase bg-[#D62B31] hover:bg-[#B91F2D] text-white px-8 py-4 rounded-xl transition-all duration-200 hover:shadow-xl hover:shadow-[#D62B31]/30 flex items-center justify-center gap-2 tracking-wide"
           >
             Start Protecting Your Family

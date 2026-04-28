@@ -19,7 +19,7 @@ const siteUrl = 'https://maricelfinancialsolutions.com'
 export const metadata: Metadata = {
   title: 'Maricel Financial Solutions | Personalized Financial Planning & Insurance',
   description:
-    'Maricel Financial Solutions helps individuals and families in the Philippines build, protect, and grow their wealth through personalized financial planning, life insurance, investments, and retirement strategies.',
+    'Helping Filipino families secure their future through smart insurance and financial planning. AIA Philippines Unit Manager | Licensed Financial Advisor | Protection | Investment | Health Coverage.',
   metadataBase: new URL(siteUrl),
   alternates: {
     canonical: siteUrl,
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     url: siteUrl,
     title: 'Maricel Financial Solutions | Personalized Financial Planning & Insurance',
     description:
-      'Helping individuals and families build, protect, and grow their wealth through personalized financial planning, life insurance, investments, and retirement strategies.',
+      'Helping Filipino families secure their future through smart insurance and financial planning. AIA Philippines Unit Manager | Licensed Financial Advisor | Protection | Investment | Health Coverage.',
     siteName: 'Maricel Financial Solutions',
     images: [{ url: 'https://placehold.co/1200x630/1e293b/60a5fa?text=Maricel+Financial+Solutions', width: 1200, height: 630 }],
   },
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Maricel Financial Solutions | Personalized Financial Planning & Insurance',
     description:
-      'Helping individuals and families build, protect, and grow their wealth through personalized financial planning, life insurance, investments, and retirement strategies.',
+      'Helping Filipino families secure their future through smart insurance and financial planning. AIA Philippines Unit Manager | Licensed Financial Advisor | Protection | Investment | Health Coverage.',
     images: ['https://placehold.co/1200x630/1e293b/60a5fa?text=Maricel+Financial+Solutions'],
   },
     generator: 'v0.app'
@@ -55,15 +55,19 @@ const jsonLd = {
   description:
     'Personalized financial planning, life and health insurance solutions, investment guidance, retirement planning, education funds, and customized financial protection packages.',
   url: siteUrl,
-  telephone: '+18083846083',
-  email: 'brow5187+maricelfinancial@gmail.com',
+  telephone: '+639088740218',
+  email: 'maricel-l.escobido@aia.com.ph',
   address: {
     '@type': 'PostalAddress',
-    addressCountry: 'US',
+    streetAddress: 'Heritage Homes',
+    addressLocality: 'Marilao',
+    addressCountry: 'PH',
+    postalCode: '3019',
   },
   founder: {
     '@type': 'Person',
-    name: 'Marlon Sarmiento',
+    name: 'Maricel Escobido',
+    jobTitle: 'AIA Philippines Unit Manager, Licensed Financial Advisor',
   },
   areaServed: 'Philippines',
   serviceType: [
