@@ -13,8 +13,8 @@ const contactInfo = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'maricel-l.escobido@aia.com.ph',
-    href: 'mailto:maricel-l.escobido@aia.com.ph',
+    value: 'advisory@maricelfinancial.com',
+    href: 'mailto:advisory@maricelfinancial.com',
   },
   {
     icon: MapPin,

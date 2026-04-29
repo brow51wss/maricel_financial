@@ -48,12 +48,12 @@ export default function Footer() {
                 0908 874 0218
               </a>
               <a
-                href="mailto:maricel-l.escobido@aia.com.ph"
+                href="mailto:advisory@maricelfinancial.com"
                 className="flex items-center gap-2.5 font-link text-sm text-slate-400 hover:text-[#D62B31] transition-colors duration-200 break-all"
                 aria-label="Email Maricel"
               >
                 <Mail className="w-4 h-4 text-[#D62B31] flex-shrink-0" aria-hidden="true" />
-                maricel-l.escobido@aia.com.ph
+                advisory@maricelfinancial.com
               </a>
               <a
                 href="https://maps.app.goo.gl/KSrhCxwuvMFbE7518"

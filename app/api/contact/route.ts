@@ -148,7 +148,7 @@ export async function POST(req: NextRequest) {
                     <p style="margin:24px 0 4px;color:#2D2D2D;font-size:14px;">Warmly,</p>
                     <p style="margin:0;color:#111111;font-size:15px;font-weight:700;">Maricel Escobido</p>
                     <p style="margin:2px 0 0;color:#D62B31;font-size:12px;">AIA Philippines Unit Manager · Licensed Financial Advisor</p>
-                    <p style="margin:4px 0 0;color:#9ca3af;font-size:12px;">📞 0908 874 0218 · <a href="mailto:maricel-l.escobido@aia.com.ph" style="color:#9ca3af;text-decoration:none;">maricel-l.escobido@aia.com.ph</a></p>
+                    <p style="margin:4px 0 0;color:#9ca3af;font-size:12px;">📞 0908 874 0218 · <a href="mailto:advisory@maricelfinancial.com" style="color:#9ca3af;text-decoration:none;">advisory@maricelfinancial.com</a></p>
                   </td>
                 </tr>
                 <!-- Footer -->

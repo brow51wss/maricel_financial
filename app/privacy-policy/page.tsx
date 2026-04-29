@@ -116,7 +116,7 @@ export default function PrivacyPolicy() {
                 <li><strong>Objection</strong> — object to the processing of your data for specific purposes</li>
                 <li><strong>Data portability</strong> — receive your data in a structured, commonly used format</li>
               </ul>
-              <p className="mt-3">To exercise any of these rights, contact us at <a href="mailto:maricel-l.escobido@aia.com.ph" className="text-[#D62B31] hover:underline">maricel-l.escobido@aia.com.ph</a>.</p>
+              <p className="mt-3">To exercise any of these rights, contact us at <a href="mailto:advisory@maricelfinancial.com" className="text-[#D62B31] hover:underline">advisory@maricelfinancial.com</a>.</p>
             </section>
 
             <section>
@@ -139,7 +139,7 @@ export default function PrivacyPolicy() {
               <div className="mt-3 p-5 rounded-xl bg-[#f9f9f9] border border-[#E9E9E9]">
                 <p className="font-semibold text-[#111111]">FA Maricel Escobido</p>
                 <p className="text-[#6b7280] text-sm mt-1">Heritage Homes, Marilao, Philippines 3019</p>
-                <p className="text-sm mt-1"><a href="mailto:maricel-l.escobido@aia.com.ph" className="text-[#D62B31] hover:underline">maricel-l.escobido@aia.com.ph</a></p>
+                <p className="text-sm mt-1"><a href="mailto:advisory@maricelfinancial.com" className="text-[#D62B31] hover:underline">advisory@maricelfinancial.com</a></p>
                 <p className="text-sm mt-1"><a href="tel:+639088740218" className="text-[#D62B31] hover:underline">0908 874 0218</a></p>
               </div>
             </section>

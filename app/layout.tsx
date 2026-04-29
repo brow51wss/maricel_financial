@@ -61,7 +61,7 @@ const jsonLd = {
     'Personalized financial planning, life and health insurance solutions, investment guidance, retirement planning, education funds, and customized financial protection packages.',
   url: siteUrl,
   telephone: '+639088740218',
-  email: 'maricel-l.escobido@aia.com.ph',
+  email: 'advisory@maricelfinancial.com',
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Heritage Homes',
