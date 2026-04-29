@@ -75,8 +75,8 @@ export default function Cookies() {
                     <span className="font-link text-[10px] font-bold text-[#6b7280] tracking-widest uppercase px-2 py-0.5 rounded-full bg-[#E9E9E9]">Functional</span>
                     <p className="font-headline font-bold text-[#111111]">Scheduling & Forms</p>
                   </div>
-                  <p className="text-[#6b7280] text-sm">When you book a consultation via Cal.com or submit a contact form, those platforms may set functional cookies to manage your booking session.</p>
-                  <p className="text-xs text-[#9ca3af] mt-2">Provider: Cal.com, Varakit</p>
+                  <p className="text-[#6b7280] text-sm">When you book a consultation via Cal.com, it may set functional cookies to manage your booking session. Our contact form uses <strong>Resend</strong> for email delivery — Resend operates entirely server-side and does not set any cookies in your browser.</p>
+                  <p className="text-xs text-[#9ca3af] mt-2">Provider: Cal.com (scheduling) · Resend (backend email — no cookies)</p>
                 </div>
               </div>
             </section>

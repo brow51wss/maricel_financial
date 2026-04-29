@@ -42,15 +42,10 @@ export default function Contact() {
     e.preventDefault()
     setStatus('loading')
     try {
-      const res = await fetch('https://varakit.com/api/email/contact-forms', {
+      const res = await fetch('/api/contact', {
         method: 'POST',
-        mode: 'cors',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          adminEmail: 'maricel-l.escobido@aia.com.ph',
-          formData: form,
-          userId: 'c79328c9-fb6b-4b45-bc2f-7adbed8c8a70',
-        }),
+        body: JSON.stringify(form),
       })
       if (res.ok) {
         setStatus('success')

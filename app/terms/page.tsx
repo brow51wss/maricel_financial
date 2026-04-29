@@ -92,7 +92,19 @@ export default function Terms() {
             </section>
 
             <section>
-              <h2 className="font-headline text-xl font-bold text-[#111111] mb-3">8. Privacy</h2>
+              <h2 className="font-headline text-xl font-bold text-[#111111] mb-3">8. Contact Form &amp; Transactional Emails</h2>
+              <p>
+                By submitting the contact form on this website, you agree that:
+              </p>
+              <ul className="list-disc list-inside mt-3 space-y-1 text-[#6b7280]">
+                <li>Your submitted information (name, email, phone, service interest, and message) will be processed by <strong>Resend</strong> to deliver a notification to our team and a confirmation email to your provided email address.</li>
+                <li>The confirmation email is a transactional message sent solely in response to your inquiry — it is not a marketing subscription.</li>
+                <li>We will not use your email address for unsolicited marketing communications without your explicit consent.</li>
+              </ul>
+            </section>
+
+            <section>
+              <h2 className="font-headline text-xl font-bold text-[#111111] mb-3">9. Privacy</h2>
               <p>
                 Your use of this website is also governed by our{' '}
                 <a href="/privacy-policy" className="text-[#D62B31] hover:underline">Privacy Policy</a>, which is incorporated into these Terms by reference.
@@ -100,21 +112,21 @@ export default function Terms() {
             </section>
 
             <section>
-              <h2 className="font-headline text-xl font-bold text-[#111111] mb-3">9. Governing Law</h2>
+              <h2 className="font-headline text-xl font-bold text-[#111111] mb-3">10. Governing Law</h2>
               <p>
                 These Terms and Conditions are governed by and construed in accordance with the laws of the <strong>Republic of the Philippines</strong>. Any disputes arising out of or in connection with these terms shall be subject to the exclusive jurisdiction of the courts of Bulacan, Philippines.
               </p>
             </section>
 
             <section>
-              <h2 className="font-headline text-xl font-bold text-[#111111] mb-3">10. Changes to These Terms</h2>
+              <h2 className="font-headline text-xl font-bold text-[#111111] mb-3">11. Changes to These Terms</h2>
               <p>
                 We reserve the right to update these Terms at any time. Changes will be posted on this page with a revised "Last updated" date. Continued use of the website after changes constitutes your acceptance of the revised terms.
               </p>
             </section>
 
             <section>
-              <h2 className="font-headline text-xl font-bold text-[#111111] mb-3">11. Contact</h2>
+              <h2 className="font-headline text-xl font-bold text-[#111111] mb-3">12. Contact</h2>
               <p>For questions regarding these Terms, contact us at:</p>
               <div className="mt-3 p-5 rounded-xl bg-[#f9f9f9] border border-[#E9E9E9]">
                 <p className="font-semibold text-[#111111]">FA Maricel Escobido</p>

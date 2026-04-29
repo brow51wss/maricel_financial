@@ -47,6 +47,9 @@ export default function PrivacyPolicy() {
                 <li>Message content submitted through our contact form</li>
                 <li>Browser type, IP address, and device information (collected automatically via analytics tools)</li>
               </ul>
+              <p className="mt-3">
+                When you submit our contact form, your name, email address, and form details are processed by <strong>Resend</strong> (our email delivery provider) to send: (1) a notification to our team, and (2) a confirmation email to the address you provided. By submitting the form, you consent to receiving this transactional confirmation email.
+              </p>
             </section>
 
             <section>
@@ -54,6 +57,7 @@ export default function PrivacyPolicy() {
               <p>Your personal data is used solely for the following purposes:</p>
               <ul className="list-disc list-inside mt-3 space-y-1 text-[#6b7280]">
                 <li>To respond to your inquiries and consultation requests</li>
+                <li>To send you a transactional confirmation email upon form submission</li>
                 <li>To provide personalized financial planning services</li>
                 <li>To send relevant information about our services (only with your consent)</li>
                 <li>To improve the performance and content of our website</li>
@@ -80,7 +84,9 @@ export default function PrivacyPolicy() {
               </p>
               <ul className="list-disc list-inside mt-3 space-y-1 text-[#6b7280]">
                 <li><strong>AIA Philippines</strong> — as required for policy processing and regulatory compliance</li>
-                <li><strong>Service providers</strong> — such as email delivery (Resend), scheduling (Cal.com), and analytics (Google Analytics, Microsoft Clarity) — who process data on our behalf under strict data processing agreements</li>
+                <li><strong>Resend</strong> (resend.com) — our transactional email provider, used to deliver form confirmation emails and team notifications. Your name, email, and form content are passed to Resend solely for this purpose.</li>
+                <li><strong>Cal.com</strong> — scheduling platform used to manage consultation bookings</li>
+                <li><strong>Google Analytics &amp; Microsoft Clarity</strong> — website analytics tools that collect anonymized usage data</li>
               </ul>
               <p className="mt-3">All third-party providers are bound by confidentiality and data protection obligations.</p>
             </section>
