@@ -85,10 +85,10 @@ export default function Cookies() {
               <h2 className="font-headline text-xl font-bold text-[#111111] mb-3">4. Managing Cookies</h2>
               <p>You can control or delete cookies through your browser settings. Here's how to manage cookies in common browsers:</p>
               <ul className="list-disc list-inside mt-3 space-y-1 text-[#6b7280]">
-                <li><a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener noreferrer" className="text-[#D62B31] hover:underline">Google Chrome</a></li>
-                <li><a href="https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop" target="_blank" rel="noopener noreferrer" className="text-[#D62B31] hover:underline">Mozilla Firefox</a></li>
-                <li><a href="https://support.apple.com/guide/safari/manage-cookies-sfri11471/mac" target="_blank" rel="noopener noreferrer" className="text-[#D62B31] hover:underline">Safari</a></li>
-                <li><a href="https://support.microsoft.com/en-us/windows/manage-cookies-in-microsoft-edge-168dab11-0753-043d-7c16-ede5947fc64d" target="_blank" rel="noopener noreferrer" className="text-[#D62B31] hover:underline">Microsoft Edge</a></li>
+                <li>Google Chrome</li>
+                <li>Mozilla Firefox</li>
+                <li>Safari</li>
+                <li>Microsoft Edge</li>
               </ul>
               <p className="mt-3 text-[#6b7280]">
                 Please note that disabling certain cookies may affect the functionality of this website.
@@ -97,8 +97,8 @@ export default function Cookies() {
 
             <section>
               <h2 className="font-headline text-xl font-bold text-[#111111] mb-3">5. Opt-Out of Analytics</h2>
-              <p>You can opt out of Google Analytics tracking by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer" className="text-[#D62B31] hover:underline">Google Analytics Opt-out Browser Add-on</a>.</p>
-              <p className="mt-3">To opt out of Microsoft Clarity, visit <a href="https://privacy.microsoft.com" target="_blank" rel="noopener noreferrer" className="text-[#D62B31] hover:underline">Microsoft's Privacy Dashboard</a>.</p>
+              <p>You can opt out of Google Analytics tracking by installing the Google Analytics Opt-out Browser Add-on.</p>
+              <p className="mt-3">To opt out of Microsoft Clarity, visit Microsoft&apos;s Privacy Dashboard.</p>
             </section>
 
             <section>
@@ -113,7 +113,6 @@ export default function Cookies() {
               <p>For questions about our cookie practices:</p>
               <div className="mt-3 p-5 rounded-xl bg-[#f9f9f9] border border-[#E9E9E9]">
                 <p className="font-semibold text-[#111111]">FA Maricel Escobido</p>
-                <p className="text-[#6b7280] text-sm mt-1">Heritage Homes, Marilao, Philippines 3019</p>
                 <p className="text-sm mt-1"><a href="mailto:advisory@maricelfinancial.com" className="text-[#D62B31] hover:underline">advisory@maricelfinancial.com</a></p>
               </div>
             </section>

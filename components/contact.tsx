@@ -1,26 +1,14 @@
 'use client'
 
 import { useState } from 'react'
-import { Send, Phone, Mail, MapPin, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react'
+import { Send, Mail, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react'
 
 const contactInfo = [
-  {
-    icon: Phone,
-    label: 'Phone',
-    value: '0908 874 0218',
-    href: 'tel:+639088740218',
-  },
   {
     icon: Mail,
     label: 'Email',
     value: 'advisory@maricelfinancial.com',
     href: 'mailto:advisory@maricelfinancial.com',
-  },
-  {
-    icon: MapPin,
-    label: 'Address',
-    value: 'Heritage Homes, Marilao, Philippines 3019',
-    href: 'https://maps.app.goo.gl/KSrhCxwuvMFbE7518',
   },
 ]
 

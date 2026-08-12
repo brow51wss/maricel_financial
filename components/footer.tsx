@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin } from 'lucide-react'
+import { Mail } from 'lucide-react'
 
 const services = [
   'Life Insurance',
@@ -40,58 +40,12 @@ export default function Footer() {
             </p>
             <div className="flex flex-col gap-3 mt-1">
               <a
-                href="tel:+639088740218"
-                className="flex items-center gap-2.5 font-link text-sm text-slate-400 hover:text-[#D62B31] transition-colors duration-200"
-                aria-label="Call Maricel at 0908 874 0218"
-              >
-                <Phone className="w-4 h-4 text-[#D62B31]" aria-hidden="true" />
-                0908 874 0218
-              </a>
-              <a
                 href="mailto:advisory@maricelfinancial.com"
                 className="flex items-center gap-2.5 font-link text-sm text-slate-400 hover:text-[#D62B31] transition-colors duration-200 break-all"
                 aria-label="Email Maricel"
               >
                 <Mail className="w-4 h-4 text-[#D62B31] flex-shrink-0" aria-hidden="true" />
                 advisory@maricelfinancial.com
-              </a>
-              <a
-                href="https://maps.app.goo.gl/KSrhCxwuvMFbE7518"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2.5 font-link text-sm text-slate-400 hover:text-[#D62B31] transition-colors duration-200"
-                aria-label="View on Google Maps"
-              >
-                <MapPin className="w-4 h-4 text-[#D62B31] flex-shrink-0" aria-hidden="true" />
-                Heritage Homes, Marilao, Philippines 3019
-              </a>
-            </div>
-
-            {/* Social links */}
-            <div className="flex items-center gap-3 mt-1">
-              <a
-                href="https://www.facebook.com/profile.php?id=100063877670048"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Follow Maricel on Facebook"
-                className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:bg-[#D62B31]/20"
-                style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.10)' }}
-              >
-                <svg className="w-4 h-4 text-slate-300" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987H7.898V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
-                </svg>
-              </a>
-              <a
-                href="https://www.messenger.com/t/100063877670048"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Message Maricel on Messenger"
-                className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:bg-[#D62B31]/20"
-                style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.10)' }}
-              >
-                <svg className="w-4 h-4 text-slate-300" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.936 1.47 5.551 3.773 7.258V22l3.451-1.895C10.06 20.352 11.014 20.5 12 20.5c5.523 0 10-4.145 10-9.257C22 6.145 17.523 2 12 2zm1.024 12.458-2.547-2.718-4.97 2.718 5.469-5.81 2.607 2.718 4.91-2.718-5.469 5.81z"/>
-                </svg>
               </a>
             </div>
           </div>
@@ -140,9 +94,7 @@ export default function Footer() {
               Take the first step toward financial security. Our first consultation is completely free.
             </p>
             <a
-              href="https://cal.com/maricelescobido/free-consultation"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/#contact"
               className="inline-flex font-link text-sm font-extrabold uppercase bg-[#D62B31] hover:bg-[#B91F2D] text-white px-6 py-3 rounded-xl transition-all duration-200 hover:shadow-lg hover:shadow-[#D62B31]/25 tracking-wide"
             >
               Book Now
@@ -165,14 +117,7 @@ export default function Footer() {
           </div>
           <p className="font-body text-xs text-slate-600">
             Designed &amp; developed by{' '}
-            <a
-              href="https://www.dumlaoandco.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-400 hover:text-[#D62B31] transition-colors duration-200"
-            >
-              Dumlao &amp; Co Productions
-            </a>
+            <span className="text-slate-400">Dumlao &amp; Co Productions</span>
           </p>
         </div>
       </div>

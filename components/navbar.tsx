@@ -107,16 +107,15 @@ export default function Navbar() {
         </a>
 
         {/* Mobile / tablet centre CTA */}
-        <a
-          href="https://cal.com/maricelescobido/free-consultation"
-          target="_blank"
-          rel="noopener noreferrer"
+        <button
+          type="button"
+          onClick={() => handleNavClick('#contact')}
           className={`lg:hidden font-link text-xs font-extrabold uppercase bg-[#D62B31] hover:bg-[#B91F2D] text-white px-4 py-2 rounded-lg transition-all duration-500 tracking-wide ${
             showMobileCta ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-1 pointer-events-none'
           }`}
         >
           Free Consultation
-        </a>
+        </button>
 
         <ul className="hidden lg:flex items-center gap-8">
           {navLinks.map((link) => {
@@ -142,14 +141,13 @@ export default function Navbar() {
         </ul>
 
         <div className="hidden lg:flex items-center gap-4">
-          <a
-            href="https://cal.com/maricelescobido/free-consultation"
-            target="_blank"
-            rel="noopener noreferrer"
+          <button
+            type="button"
+            onClick={() => handleNavClick('#contact')}
             className="font-link text-sm font-extrabold uppercase bg-[#D62B31] hover:bg-[#B91F2D] text-white px-5 py-2.5 rounded-lg transition-all duration-200 hover:shadow-lg hover:shadow-[#D62B31]/30 tracking-wide"
           >
             Book Now
-          </a>
+          </button>
         </div>
 
         <button
@@ -181,14 +179,13 @@ export default function Navbar() {
               </button>
             )
           })}
-          <a
-            href="https://cal.com/maricelescobido/free-consultation"
-            target="_blank"
-            rel="noopener noreferrer"
+          <button
+            type="button"
+            onClick={() => handleNavClick('#contact')}
             className="font-link text-sm font-extrabold uppercase bg-[#D62B31] hover:bg-[#B91F2D] text-white px-5 py-3 rounded-lg transition-all duration-200 mt-2 tracking-wide text-center"
           >
             Book Now
-          </a>
+          </button>
         </div>
       )}
     </header>

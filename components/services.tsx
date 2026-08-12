@@ -123,9 +123,7 @@ export default function Services() {
         {/* Bottom CTA */}
         <div className="flex justify-center mt-14">
           <a
-            href="https://cal.com/maricelescobido/free-consultation"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
             className="group inline-flex items-center gap-3 font-link text-sm font-semibold text-[#111111] hover:text-[#D62B31] transition-colors duration-200"
           >
             <span className="border-b-2 border-[#D62B31] pb-0.5">Get a Personalized Services Plan</span>

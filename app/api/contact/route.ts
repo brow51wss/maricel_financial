@@ -121,16 +121,9 @@ export async function POST(req: NextRequest) {
                     <p style="margin:0 0 16px;color:#2D2D2D;font-size:15px;line-height:1.7;">
                       Hi <strong>${name.split(' ')[0]}</strong>,
                     </p>
-                    <p style="margin:0 0 16px;color:#6b7280;font-size:14px;line-height:1.7;">
+                    <p style="margin:0 0 24px;color:#6b7280;font-size:14px;line-height:1.7;">
                       Thank you for reaching out to <strong>Maricel Financial Solutions</strong>. I've received your inquiry and will personally review it and get back to you as soon as possible — typically within <strong>24 hours</strong>.
                     </p>
-                    <p style="margin:0 0 24px;color:#6b7280;font-size:14px;line-height:1.7;">
-                      In the meantime, if you'd like to book a time directly, feel free to use my scheduling link below.
-                    </p>
-
-                    <div style="text-align:center;margin:32px 0;">
-                      <a href="https://cal.com/maricelescobido/free-consultation" style="display:inline-block;background:#D62B31;color:#ffffff;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;text-decoration:none;padding:14px 32px;border-radius:10px;">Book a Free Consultation</a>
-                    </div>
 
                     <!-- Summary -->
                     <div style="background:#f9f9f9;border-radius:10px;padding:20px 24px;margin-top:8px;">
@@ -148,14 +141,14 @@ export async function POST(req: NextRequest) {
                     <p style="margin:24px 0 4px;color:#2D2D2D;font-size:14px;">Warmly,</p>
                     <p style="margin:0;color:#111111;font-size:15px;font-weight:700;">Maricel Escobido</p>
                     <p style="margin:2px 0 0;color:#D62B31;font-size:12px;">AIA Philippines Unit Manager · Licensed Financial Advisor</p>
-                    <p style="margin:4px 0 0;color:#9ca3af;font-size:12px;">📞 0908 874 0218 · <a href="mailto:advisory@maricelfinancial.com" style="color:#9ca3af;text-decoration:none;">advisory@maricelfinancial.com</a></p>
+                    <p style="margin:4px 0 0;color:#9ca3af;font-size:12px;"><a href="mailto:advisory@maricelfinancial.com" style="color:#9ca3af;text-decoration:none;">advisory@maricelfinancial.com</a></p>
                   </td>
                 </tr>
                 <!-- Footer -->
                 <tr>
                   <td style="background:#f9f9f9;padding:20px 40px;border-top:1px solid #f0f0f0;">
                     <p style="margin:0;color:#9ca3af;font-size:12px;text-align:center;">
-                      <a href="https://www.maricelfinancial.com" style="color:#D62B31;text-decoration:none;">maricelfinancial.com</a> · Heritage Homes, Marilao, Philippines 3019
+                      <a href="https://www.maricelfinancial.com" style="color:#D62B31;text-decoration:none;">maricelfinancial.com</a>
                     </p>
                     <p style="margin:8px 0 0;color:#c4c4c4;font-size:11px;text-align:center;">You received this because you submitted a form on our website.</p>
                   </td>

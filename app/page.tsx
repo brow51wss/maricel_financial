@@ -44,22 +44,6 @@ export default function Home() {
       <FAQ />
       <Contact />
       <Footer />
-
-      {/* Floating Messenger button */}
-      <a
-        href="https://www.messenger.com/t/100063877670048"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Chat with Maricel on Messenger"
-        className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full shadow-2xl flex items-center justify-center transition-transform duration-200 hover:scale-110"
-        style={{
-          background: 'linear-gradient(135deg, #0099FF 0%, #A033FF 100%)',
-        }}
-      >
-        <svg className="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 2C6.477 2 2 6.145 2 11.243c0 2.936 1.47 5.551 3.773 7.258V22l3.451-1.895C10.06 20.352 11.014 20.5 12 20.5c5.523 0 10-4.145 10-9.257C22 6.145 17.523 2 12 2zm1.024 12.458-2.547-2.718-4.97 2.718 5.469-5.81 2.607 2.718 4.91-2.718-5.469 5.81z"/>
-        </svg>
-      </a>
     </main>
   )
 }

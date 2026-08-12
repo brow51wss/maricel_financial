@@ -60,15 +60,7 @@ const jsonLd = {
   description:
     'Personalized financial planning, life and health insurance solutions, investment guidance, retirement planning, education funds, and customized financial protection packages.',
   url: siteUrl,
-  telephone: '+639088740218',
   email: 'advisory@maricelfinancial.com',
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: 'Heritage Homes',
-    addressLocality: 'Marilao',
-    addressCountry: 'PH',
-    postalCode: '3019',
-  },
   founder: {
     '@type': 'Person',
     name: 'Maricel Escobido',

@@ -127,9 +127,7 @@ export default function FAQ() {
 
               {/* Quick CTA under the image */}
               <a
-                href="https://cal.com/maricelescobido/free-consultation"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#contact"
                 className="group flex items-center justify-between gap-4 bg-[#D62B31] hover:bg-[#B91F2D] rounded-2xl px-6 py-5 transition-all duration-200 hover:shadow-xl hover:shadow-[#D62B31]/30"
               >
                 <div>
